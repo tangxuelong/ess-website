@@ -382,7 +382,7 @@ export default function Home({ teamData, productData}) {
           </div>
           <Script
             id="stripe-js"
-            src="https://cdn.bootcdn.net/ajax/libs/jquery/3.6.0/jquery.min.js"
+            src="/jquery.min.js"
             onLoad={() => {
               InitNav() // 初始化应该亮哪个
               let list = ['nav-0','nav-1','nav-2','nav-3','nav-4','nav-5']
