@@ -1,0 +1,589 @@
+@font-face{
+  font-family: 'MFJianHei_Noncommercial-Regular';
+  src : url('/MFJianHei_Noncommercial.ttf');
+}
+
+
+  .nav {
+    height: 100px;
+    background: #222328;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    width: 100%;
+    z-index: 999;
+  }
+  .navContainer {
+    width: 1200px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .navLogo {
+    width: 182px;
+  }
+  .navLogo img {
+    width: 100%;
+    display: block;
+  }
+  .navItemList {
+    margin-right: 44px;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: center;
+  }
+  .navItem {
+    width: 100px;
+    height: 36px;
+    line-height: 36px;
+    text-align: center;
+    border-radius: 18px;
+    font-size: 16px;
+    font-family: PingFang SC;
+    font-weight: 400;
+    color: #FFFFFF;
+    margin-right: 31px;
+  }
+  .navItem:last-child {
+    margin-right: 0;
+  }
+  .navItemActive {
+    background: #DFB856;
+  }
+
+.viewConent {
+  width: 100%;
+  padding-top: 100px;
+}
+.banner {
+  width: 100%;
+  min-height: 768px;
+  position: relative;
+  height: calc(100vh - 100px);
+  background: url('/banner1.png') no-repeat;
+  background-position: center;
+  background-size: 100% 100%;
+}
+.banner img {
+  width: 100%;
+  display: block;
+}
+.bannerContent {
+  position: absolute;
+  top: 27.6%;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+}
+.companyName {
+  font-size: 100px;
+  font-family: MFJianHei_Noncommercial-Regular;
+  font-weight: 400;
+  color: #FFFFFF;
+}
+.companyDesc1 {
+  margin-top: 6.4%;
+  font-size: 60px;
+  font-family: PingFang SC;
+  font-weight: 400;
+  color: #FFFFFF;
+  margin-top: 64px;
+  margin-bottom: 109px;
+
+}
+.companyDesc2 {
+  font-size: 17px;
+  font-family: PingFang SC;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.touzicelue {
+  background: #ebf2f3;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  padding-bottom: 82px;
+}
+
+.touzicelueTitle {
+  width: 180px;
+  height: 52px;
+  font-size: 45px;
+  font-family: PingFang SC;
+  font-weight: 400;
+  color: #000000;
+  position: relative;
+  margin-top: 59px;
+}
+.touzicelueTitleBg {
+  position: absolute;
+  width: 180px;
+  opacity: 0.7;
+  bottom: 0;
+  left: 0;
+}
+.touzicelueImageList {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  margin-top: 92px;
+  flex-wrap: wrap;
+}
+.touzicelueImageList>div {
+  margin: 0 105px !important;
+}
+.touzicelueContent {
+  margin-top: 85px;
+}
+.touzicelueContent p{
+  max-width: 1180px;
+  font-size: 20px;
+  font-family: PingFang SC;
+  font-weight: 400;
+  color: #333333;
+  line-height: 42px;
+}
+.touzicelueStarList {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  margin-top: 96px;
+  flex-wrap: wrap;
+}
+.touzicelueStarList>div {
+  margin: 0 4.5px !important;
+}
+
+.teamIntro {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  background: url('/background2.png') no-repeat;
+  background-position: center;
+  background-size: 100% 100%;
+}
+
+.teamList {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  margin-top: 80px;
+  max-width: 1200px;
+  padding-bottom: 100px;
+}
+
+.teamItem {
+  max-width: 370px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  min-height: 550px;
+  margin: 0 15px 0 15px;
+  border: 2px solid #E8E9E9;
+  border-radius: 10px;
+  padding-top: 51px;
+  margin-bottom: 70px;
+}
+
+.teamName {
+  font-size: 16px;
+  font-family: PingFang SC;
+  font-weight: 400;
+  color: #FFFFFF;
+  line-height: 26px;
+  margin-top: 33px;
+}
+.teamTag {
+  font-size: 16px;
+  font-family: PingFang SC;
+  font-weight: 400;
+  color: #FFFFFF;
+  line-height: 26px;
+}
+.teamDesc {
+  font-size: 12px;
+  font-family: Adobe Heiti Std;
+  font-weight: normal;
+  color: rgba(255, 255, 255, 0.7);
+  line-height: 26px;
+  margin: 38px 24px 0 24px;
+}
+
+.touzixiangmu {
+  background: #ebf2f3;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.productList {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  margin-top: 80px;
+  max-width: 1200px;
+  padding-bottom: 100px;
+}
+
+.productItem {
+  max-width: 280px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  min-height: 330px;
+  margin: 0 10px;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 24px;
+  background: #FFF;
+}
+
+.productImg {
+  width: 100%;
+  height: 165px;
+  padding: 17px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+.productImg img {
+  max-width: 100%;
+  max-height: 100%;
+  display: block;
+}
+
+.productContent {
+  padding: 13px 30px 0 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.productName {
+  font-size: 13px;
+  font-weight: 500;
+}
+.productDesc {
+  font-size: 12px;
+}
+.news {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  padding-bottom: 135px;
+}
+.newsContent {
+  max-width: 1200px;
+  padding: 0 40px;
+}
+.newsTypeTitle {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-top: 92px;
+}
+.newsTypeTitle div{
+  height: 34px;
+  font-size: 35px;
+  font-family: PingFang SC;
+  font-weight: 400;
+  color: #222328;
+  width: 50%;
+  
+}
+.newsTypeTitle div:last-child {
+  padding-left: 18px;
+}
+
+.mixnewsContent {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-start;
+  
+}
+.mixnewsContent>div {
+  width: 50%;
+  margin-top: 37px;
+  padding-right: 10px;
+}
+.mixnewsContent>div:first-child {
+  border-right: 1px solid rgba(208, 159, 38, 0.6);
+}
+.mixnewsContent>div:last-child {
+  margin-left: 28px;
+}
+.mixnewsContent div.postItem {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: flex-start;
+}
+.mixnewsContent div.postItem:last-child {
+  margin-top: 39px;
+}
+.mixnewsContent div.postItem img {
+  display: flex;
+  flex: 0 0 134px;
+  margin-right: 10px;
+}
+.mixnewsContent div.postItem .postItemContent {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start
+}
+
+.mixnewsContent div.postItem .postItemContent .postItemCTitle {
+  color: rgba(208, 159, 38, 1);
+  font-size: 18px;
+}
+.mixnewsContent div.postItem .postItemContent .postItemCDesc {
+  color: rgba(34, 35, 40, 1);
+  font-size: 14px;
+  line-height: 20px;
+  margin-top: 20px;
+}
+.mixnewsContent div.postItem .postItemContent .postItemCTime {
+  color: rgba(34, 35, 40, 1);
+  font-size: 14px;
+  line-height: 20px;
+  align-self: flex-end;
+}
+
+.lianxiwomen {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  background: url('/background3.png') no-repeat;
+  background-position: center;
+  background-size: 100% 100%;
+  padding: 156px 0 167px 0;
+}
+
+.lianxiwomenTel {
+  font-size: 18px;
+  font-family: PingFang SC;
+  font-weight: 400;
+  color: #FFFFFF;
+  line-height: 28px;
+  margin-top: 46px;
+}
+.lianxiwomenContent {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: flex-start;
+  margin-top: 124px;
+  flex-wrap: wrap;
+}
+.lianxiwomenOther {
+  font-family: PingFang SC;
+  color: rgba(255, 255, 255, 0.8);
+  line-height: 28px;
+}
+.lianxiwomenOther p{
+  margin-bottom: 40px;
+}
+.wechat {
+  width: 200px;
+  height: 200px;
+}
+.wechat img{
+  width: 100%;
+  display: block;
+}
+.newsContent900 {
+ display: none;
+}
+.navMenus {
+  display: none;
+}
+@media (max-width: 680px) {
+  .touzicelueImageList {
+    display: none;
+  }
+  .companyName {
+    font-size: 50px;
+  }
+  .companyDesc1 {
+    margin-top: 6.4%;
+    font-size: 30px;
+    margin-top: 34px;
+    margin-bottom: 59px;
+}
+}
+
+@media (max-width: 900px) {
+  .bannerContent{
+    padding: 0 40px;
+  }
+  .touzicelueContent {
+    padding: 0 40px;
+  }
+}
+@media (max-width: 889px) {
+  .lianxiwomenContent {
+    flex-direction: column !important;
+  }
+  .lianxiwomenOther {
+    margin: 0 !important;
+  }
+}
+@media (max-width: 767px) {
+  .nav {
+    height: 54px;
+    padding: 0 10px;
+  }
+  .navContainer {
+    position: relative;
+  }
+  .navMenus {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  .navMenus span {
+    width: 20px;
+    height: 2px;
+    border-radius: 1px;
+    background: #FFF;
+    margin: 2px;
+  }
+  .navItemList {
+    display: none;
+    right: 0;
+    top: 54px;
+    position: absolute;
+    background: rgba(1, 1, 1, 0.6);
+    flex-direction: column;
+    width: 100%;
+    margin: 0;
+    padding: 20px;
+    width: 150px;
+  }
+  .navItem {
+    margin-right: 0;
+  }
+  .navLogo{
+    height: 40px;
+  }
+  .navLogo img {
+    height: 100%;
+    width: auto;
+    display: block;
+  }
+  .banner {
+    height: calc (100vh - 54px);
+    background-size: auto 100%;
+  }
+  .viewConent {
+    width: 100%;
+    padding-top: 54px;
+  }
+  .teamTag {
+    margin: 0 15px;
+  }
+  .newsContent {
+    padding: 0 20px;
+  }
+  .mixnewsContent {
+    margin-top: 0;
+    flex-wrap: wrap;
+    padding: 0;
+    justify-content: center;
+    width: 100%;
+  }
+  .mixnewsContent div {
+    border: none !important;
+    width: 100% !important;
+    padding: 0 !important;
+  }
+
+  .mixnewsContent div:last-child {
+    margin-left: 0;
+  }
+   
+  .mixnewsContent div.postItem {
+    flex-direction: column;
+  }
+  .mixnewsContent div.postItem:last-child {
+    margin-top: 10px;
+  }
+  .mixnewsContent div.postItem img {
+    width: 100%;
+    flex: 1;
+    display: block;
+  }
+  .newsContent900 {
+    display: block;
+    width: 100%;
+  }
+  .teamIntro {
+    background-size: auto 100%;
+  }
+  .newsContent1200 {
+    display: none !important;
+  }
+  .bannerContent{
+    padding: 0 20px;
+  }
+  .touzicelueContent {
+    padding: 0 20px;
+    margin-top: 20px !important;
+  }
+  .productList {
+    margin-top: 40px;
+    padding-bottom: 20px;
+  }
+  .touzicelueContent p {
+    font-size: 14px;
+    line-height: 28px;
+  }
+  .news {
+    padding-bottom: 40px;
+  }
+  .lianxiwomen {
+    background-size: auto 100%;
+    padding: 40px 20px;
+  }
+  .lianxiwomenOther p {
+    line-height: 20px !important;
+    margin-bottom: 15px !important;
+  }
+  .lianxiwomenContent {
+    margin-top: 24px;
+  }
+  .lianxiwomenOther>div:first-child {
+    margin-bottom: 10px !important;
+  }
+  .touzicelueStarList {
+    margin-top: 50px;
+  }
+}
