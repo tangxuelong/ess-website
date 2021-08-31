@@ -282,7 +282,7 @@ export default function Home({ teamData, productData}) {
                   <div className={styles.productImg} style={{background: t.color}}><img src={t.headImg} /></div>
                   <div className={styles.productContent}>
                     <p className={styles.productName}>{t.name}</p>
-                    <p className={styles.productDesc}>{t.desc}</p>
+                    <p className={styles.productDesc + ' TextWidthScope8'}>{t.desc}</p>
                   </div>
                 </div>)
               }
@@ -339,12 +339,22 @@ export default function Home({ teamData, productData}) {
                   <div>玖兆精选</div>
                   <div className={styles.postItem}>
                     <img src='/精选1.png'/>
+                    <div className={styles.postItemContent}>
+                      <p className={styles.postItemCTitle}>玖兆投资公益在行动</p>
+                      <p className={styles.postItemCDesc}>2021年7月24日为支持环北京的张家口康宝县教育公益事业的发展，玖兆投资董事长沈洪利带领公司同事一行赴康保县芦家营乡开展了助学扶贫公益活动。 </p>
+                      <p className={styles.postItemCTime}>2021.08.22</p>
+                    </div>
                   </div>
                 </div>
                 <div className={styles.dongtaiContent}>
                   <div>项目动态</div>
                   <div className={styles.postItem}>
                     <img src='/精选1.png'/>
+                    <div className={styles.postItemContent}>
+                      <p className={styles.postItemCTitle}>玖兆投资公益在行动</p>
+                      <p className={styles.postItemCDesc}>2021年7月24日为支持环北京的张家口康宝县教育公益事业的发展，玖兆投资董事长沈洪利带领公司同事一行赴康保县芦家营乡开展了助学扶贫公益活动。 </p>
+                      <p className={styles.postItemCTime}>2021.08.22</p>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -355,7 +365,8 @@ export default function Home({ teamData, productData}) {
               <div style={{zIndex:9, height: '20px',background: '#E1C280'}} className={styles.touzicelueTitleBg}></div>
               <div style={{zIndex:10, height: '52px', color: '#FFF'}} className={styles.touzicelueTitleBg}>联系我们</div>
             </div>
-            <p className={styles.lianxiwomenTel}>联系电话：010-53398289 邮箱：zhaoling@jzcap.com</p>
+            <p className={styles.lianxiwomenTel}>联系电话：010-53398289 <span>邮箱：zhaoling@jzcap.com</span></p>
+            <div className={styles.lianxiwomendiv}></div>
               <div className={styles.lianxiwomenContent}>
                 <div className={styles.lianxiwomenOther} style={{margin: '0 58px'}}>
                   <div style={{fontSize: '18px', marginBottom: '40px'}}>办公地址</div>

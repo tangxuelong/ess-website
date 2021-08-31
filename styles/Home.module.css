@@ -61,7 +61,7 @@
 }
 .banner {
   width: 100%;
-  min-height: 768px;
+  min-height: 400px;
   position: relative;
   height: calc(100vh - 100px);
   background: url('/banner1.png') no-repeat;
@@ -74,13 +74,11 @@
 }
 .bannerContent {
   position: absolute;
-  top: 27.6%;
-  left: 0;
   width: 100%;
   height: 100%;
   display: flex;
   flex-direction: column;
-  justify-content: flex-start;
+  justify-content: center;
   align-items: center;
 }
 .companyName {
@@ -95,8 +93,9 @@
   font-family: PingFang SC;
   font-weight: 400;
   color: #FFFFFF;
-  margin-top: 64px;
-  margin-bottom: 109px;
+  margin-top: 6.4vh;
+  margin-bottom: 10.9vh;
+
 
 }
 .companyDesc2 {
@@ -378,12 +377,12 @@
 .lianxiwomen {
   display: flex;
   flex-direction: column;
-  justify-content: flex-start;
+  justify-content: center;
   align-items: center;
   background: url('/background3.png') no-repeat;
   background-position: center;
   background-size: 100% 100%;
-  padding: 156px 0 167px 0;
+  padding: 6vh 0;
 }
 
 .lianxiwomenTel {
@@ -392,14 +391,14 @@
   font-weight: 400;
   color: #FFFFFF;
   line-height: 28px;
-  margin-top: 46px;
+  margin-top: 4.6vh;
 }
 .lianxiwomenContent {
   display: flex;
   flex-direction: row;
   justify-content: center;
   align-items: flex-start;
-  margin-top: 124px;
+  margin-top: 12.4vh;
   flex-wrap: wrap;
 }
 .lianxiwomenOther {
@@ -408,7 +407,7 @@
   line-height: 28px;
 }
 .lianxiwomenOther p{
-  margin-bottom: 40px;
+  margin-bottom: 4vh;
 }
 .wechat {
   width: 200px;
@@ -500,7 +499,7 @@
     display: block;
   }
   .banner {
-    height: calc (100vh - 54px);
+    height: calc(100vh - 54px);
     background-size: auto 100%;
   }
   .viewConent {
@@ -530,16 +529,33 @@
     margin-left: 0;
   }
    
-  .mixnewsContent div.postItem {
-    flex-direction: column;
-  }
+
   .mixnewsContent div.postItem:last-child {
     margin-top: 10px;
   }
   .mixnewsContent div.postItem img {
-    width: 100%;
-    flex: 1;
-    display: block;
+    flex: 0 0 140px;
+    width: 140px;
+    display: flex;
+  }
+  .mixnewsContent div.postItem .postItemCTitle {
+    font-size: 14px !important;
+  }
+  .mixnewsContent div.postItem .postItemCDesc {
+    font-size: 12px !important;
+    line-height: 18px !important;
+    margin-top: 5px !important;
+    text-overflow: -o-ellipsis-lastline;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    line-clamp: 3;
+    -webkit-box-orient: vertical;
+  } 
+  .mixnewsContent div.postItem .postItemCTime {
+    font-size: 12px !important;
+    align-items: flex-end !important;
   }
   .newsContent900 {
     display: block;
@@ -573,9 +589,20 @@
     background-size: auto 100%;
     padding: 40px 20px;
   }
+  .lianxiwomenOther:first-child {
+    margin-bottom: 10px !important;
+  }
+  .lianxiwomenOther:last-child {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+  }
   .lianxiwomenOther p {
-    line-height: 20px !important;
-    margin-bottom: 15px !important;
+    line-height: 18px !important;
+    margin-bottom: 5px !important;
+    font-size: 12px;
   }
   .lianxiwomenContent {
     margin-top: 24px;
@@ -585,5 +612,60 @@
   }
   .touzicelueStarList {
     margin-top: 50px;
+  }
+
+  .touzicelueTitle {
+    width: 90px;
+    height: 26px !important;
+    font-size: 22px;
+    font-family: PingFang SC;
+    font-weight: 400;
+    color: #000000;
+    position: relative;
+    margin-top: 30px;
+    margin-bottom: 10px;
+  }
+  .touzicelueTitle div:first-child {
+    height: 13px !important;
+  }
+  .touzicelueTitleBg {
+    height: 26px !important;
+    position: absolute;
+    width: 90px;
+    opacity: 0.7;
+    bottom: 0;
+    left: 0;
+  }
+  .teamList {
+    margin-top: 40px;
+    padding-bottom: 20px;
+  }
+  .teamItem {
+    margin-bottom: 25px;
+  }
+  .productItem {
+    min-width: 100px !important;
+    width: 43vw;
+    margin: 0 5px 10px 5px;
+    min-height: 270px;
+  }
+  .productImg {
+    height: 100px;
+  }
+  .productContent{
+    padding: 13px;
+    
+  }
+  .lianxiwomenTel {
+    font-size: 16px;
+  }
+  .lianxiwomenTel span {
+    display: block;
+  }
+  .lianxiwomendiv {
+    margin: 0 10px;
+    height: 24px;
+    border-bottom: 1px solid #dfb856;
+    width: 100%;
   }
 }

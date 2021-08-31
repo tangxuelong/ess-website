@@ -35,6 +35,15 @@ a {
   line-clamp: 3;
   -webkit-box-orient: vertical;
 }
+.TextWidthScope8{
+  text-overflow: -o-ellipsis-lastline;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 8;
+  line-clamp: 8;
+  -webkit-box-orient: vertical;
+}
 
 .footerCopyRight {
   height: 150px;
