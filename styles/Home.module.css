@@ -48,6 +48,9 @@
     color: #FFFFFF;
     margin-right: 31px;
   }
+  .navItem:hover {
+    cursor: pointer
+  }
   .navItem:last-child {
     margin-right: 0;
   }
@@ -64,7 +67,7 @@
   min-height: 400px;
   position: relative;
   height: calc(100vh - 100px);
-  background: url('/banner1.png') no-repeat;
+  background: url('/banner1.jpg') no-repeat;
   background-position: center;
   background-size: 100% 100%;
 }
@@ -127,7 +130,6 @@
 .touzicelueTitleBg {
   position: absolute;
   width: 180px;
-  opacity: 0.7;
   bottom: 0;
   left: 0;
 }
@@ -170,7 +172,7 @@
   flex-direction: column;
   justify-content: flex-start;
   align-items: center;
-  background: url('/background2.png') no-repeat;
+  background: url('/background2.jpg') no-repeat;
   background-position: center;
   background-size: 100% 100%;
 }

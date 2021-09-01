@@ -166,6 +166,10 @@ export default function Home({ teamData, productData}) {
         <title>玖兆投资</title>
         <meta name="description" content="玖兆康乾投资管理有限公司成立于2016年5月，在北京、苏州、大连、西安、南京、成都、长沙等地设有分支机构，目前旗下管理多支基金，实际管理资金规模超过30亿元人民币。" /> 
         <meta name="keywords" content="玖兆投资" />
+        <link
+          rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+        />
         <link rel="icon" href="/favicon.ico" />
       </Head>
 
@@ -234,7 +238,7 @@ export default function Home({ teamData, productData}) {
                 height={130}
               />
             </div>
-            <div className={styles.touzicelueContent}>
+            <div className={styles.touzicelueContent  + ' animate__animated animate__fadeInRight animate__delay-2s'}>
               <p>在投资策略上，公司主要围绕硬科技领域项目开展投资，专注于高端装备制造、人工智能大数据、生物医药大健康、节能环保新材料、新一代信息技术、军民融合等高成长的新兴产业的投资及并购，投资风格是“精品+赋能+重仓”，核心优势是“专业精深+价值投资+全面赋能”。前期筛选优质的投资项目，后续为被投资企业提供专业、全面、管家式的投行服务，进行深度赋能。 </p><p style={{marginTop: '40px'}}>公司主要围绕《中国制造2025》、《国民经济和社会发展第十四个五年规划和2035年远景目标纲要》确定的方向以及我国在关键领域存在的短板和不足，重点投资于高端装备制造、人工智能与大数据、生物医药大健康、新能源新材料、新一代信息技术、军民融合等领域能够实现进口替代、自主可控、国际引领的项目。”</p>
             </div>
             <div className={styles.touzicelueStarList}>
@@ -252,7 +256,7 @@ export default function Home({ teamData, productData}) {
           <div id="nav-2-content" className={styles.teamIntro}>
             <div className={styles.touzicelueTitle}>
               <div style={{zIndex:9, height: '20px',background: '#E1C280'}} className={styles.touzicelueTitleBg}></div>
-              <div style={{zIndex:10, height: '52px'}} className={styles.touzicelueTitleBg}>团队介绍</div>
+              <div style={{zIndex:10, height: '52px', color: '#FFF'}} className={styles.touzicelueTitleBg}>团队介绍</div>
             </div>
             <div className={styles.teamList}>
               {
