@@ -430,7 +430,7 @@ export default function Home({ teamData, productData, articleListType1, articleL
                 </div>
               </div>
           </div>
-          <div className='footerCopyRight wow fadeInUp' data-wow-duration="0.5s" data-wow-delay="0s">
+          <div className='footerCopyRight'>
           Copyright (©) 2020 由 玖兆投资 提供技术支持!
           </div>
           <Script
