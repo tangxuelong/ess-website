@@ -48,10 +48,10 @@ function Blog({ posts , preArtile, nextArtile, postsList}) {
               </div>
               <div id="navList" className={styles.navItemList}>
                 <div id="nav-1" className={styles.navItem} >
-                  投资策略
+                  关于我们
                 </div>
                 <div id="nav-2" className={styles.navItem} >
-                  团队介绍
+                  管理团队
                 </div>
                 <div id="nav-3" className={styles.navItem} >
                   投资项目
@@ -60,7 +60,7 @@ function Blog({ posts , preArtile, nextArtile, postsList}) {
                   玖兆动态
                 </div>
                 <div id="nav-5" className={styles.navItem} >
-                  关于我们
+                  联系我们
                 </div>
               </div>
             </div>

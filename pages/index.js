@@ -11,37 +11,37 @@ export async function getStaticProps() {
       headImg: '/shl.png',
       name: '沈洪利',
       tag: '玖兆投资董事长、创始人、资深保荐代表人',
-      desc: '中信建投证券投资银行部15年从业经验，成功运作的资产证券化市值超过千亿，为资产所有者赚取了丰厚的投资收益，为我国的产业结构调整、升级，为中国制造2025做出了积极贡献。投行从业期间有四年时间负责公司投资银行质量控制工作，经手把关、指导的各类投行项目近百个。从创立玖兆投资以来，投资了天智航（688277.SH）、百望股份、南京天溯、惠强新材、乐聚机器人、京冶轴承、元年科技、百赛飞、苏州百迈、大账房等一系列知名项目，得到了同行及市场的广泛认可。'
+      desc: '中信建投证券投资银行部15年从业经验，成功运作的资产证券化市值超过千亿，为资产所有者赚取了丰厚的投资收益，为我国的产业结构调整、升级，为中国制造2025做出了积极贡献。投行从业期间阶段性承担公司投资银行质量控制工作，经手把关、指导的各类投行项目近百个。从创立玖兆投资以来，投资了一系列知名项目，为投资人提供了丰厚的回报。'
     },
     {
       headImg: '/yy.png',
       name: '远扬',
       tag: '执行总裁、创始合伙人',
-      desc: '毕业于对外经济贸易大学，曾任太平洋资产管理有限公司高级专务、大连彭博投资管理有限公司董事总经理、万盈投资有限公司副总经理等职务。拥有丰富的产业资源和人脉，与首创证券、光大控股、平安集团等大型金融机构及众多地产公司具有多年良好的合作基础，掌握众多投融资渠道，与众多上市公司及政府、央企保持多年良好的合作基础。并有天智航 (688277)、小米集团(01810)、奇安信(688561)等重点项目投资经历。'
+      desc: '毕业于对外经济贸易大学，曾任太平洋资产管理有限公司区域高管，大连彭博投资管理有限公司董事总经理、万盈投资有限公司高管职务。拥有丰富的产业资源和人脉，与国内外诸多大型金融机构、地产公司、上市公司及政府、央企等建立了良好的合作关系。'
     },
     {
       headImg: '/tgq.png',
       name: '唐国庆',
       tag: '合伙人',
-      desc: '江苏大学医学院医学检验专业，医学学士、主管检验师。曾任江苏迈邦生物科技有限公司总经理，曾任中钰资本（北京）有限公司高管，负责医疗器械（体外诊断）、医疗服务方向的投资业务。个人经历贯穿医疗领域全产业链，具有较深的行业和产业背景，深谙医疗行业发展逻辑和趋势，擅长医疗器械、医疗服务领域项目挖掘和价值判断，行业资源丰富。'
+      desc: '江苏大学医学院医学检验专业毕业。曾任江苏迈邦生物科技有限公司总经理、中钰资本（北京）有限公司高管，在医疗器械（体外诊断）、医疗服务领域拥有丰富的投资经验。个人经历贯穿医疗领域全产业链，具有较深的行业和产业背景，深谙医疗行业发展逻辑和趋势，擅长医疗器械、医疗服务领域项目挖掘和价值判断，行业资源丰富。'
     },
     {
       headImg: '/wzw.png',
       name: '汪志伟',
       tag: '合伙人',
-      desc: '中信建投证券投资银行部15年从业经验，成功运作的资产证券化市值超过千亿，为资产所有者赚取了丰厚的投资收益，为我国的产业结构调整、升级，为中国制造2025做出了积极贡献。投行从业期间有四年时间负责公司投资银行质量控制工作，经手把关、指导的各类投行项目近百个。从创立玖兆投资以来，投资了天智航（688277.SH）、百望股份、南京天溯、惠强新材、乐聚机器人、京冶轴承、元年科技、百赛飞、苏州百迈、大账房等一系列知名项目，得到了同行及市场的广泛认可。'
-    },
-    {
-      headImg: '/xwh.png',
-      name: '肖文虎',
-      tag: '合伙人',
-      desc: '曾任职于招商证券和光大证券，十余年服务过数十家上市公司及大股东，具有丰富的债权和股权投资经验，完成业务规模近百亿，服务过索芙特、国海证券、卓胜微、梦洁股份、文化长城、霸王集团等等上市公司及股东，股权投资案例包括：德奥通航、京冶轴承、南京天溯、银河水滴等等，对注册制时代的资本市场有独到深刻的理解。'
+      desc: '曾任中国平安资深业务主管，国际龙奖获得者，多次荣获分区销冠，并获得中国平安2014年全国第八保单记录。在多个领域拥有十余年的创业成功经历，并获得过中国品牌高峰论坛品牌跨界创新奖。拥有丰富的产业投资经验和丰富的产业资源人脉。'
     },
     {
       headImg: '/lry.png',
       name: '刘端岩',
       tag: '合伙人',
-      desc: '曾任职民生银行多年，参与多个上市公司融资。曾任煜盛文化（HK01859）董助兼证代，负责上市筹备、行业研究、投资协议签署等工作。曾担任多项国家总决赛评委及大型企业专家顾问，拥有丰富的上市公司产业资源及投资经验，具备扎实的研究功底，擅长发掘产业细分龙头项目，投资案例：鹍远基因、天智航（SH688277）、南京天溯等细分龙头项目。'
+      desc: '曾任职民生银行多年，参与多个上市公司融资，沉淀了丰富的机构客户资源。同时担任多项国家级创新创业大赛评委及大型企业专家顾问，拥有丰富的上市公司产业资源及投资经验，具备扎实的研究功底，擅长发掘产业细分龙头项目。'
+    },
+    {
+      headImg: '/xwh.png',
+      name: '肖文虎',
+      tag: '合伙人',
+      desc: '曾任职于招商证券和光大证券，十余年服务过近百家上市公司及大股东，在上市公司债权和股权投资及创新方案设计、资产重组、市值管理等方面拥有丰富的实操经验，完成业务规模超两百亿，对中国资本市场政策及动态具有敏锐的把握。'
     }
   ]
   const productData = [
@@ -49,49 +49,55 @@ export async function getStaticProps() {
       headImg: '/product-tzh.png',
       color: 'rgba(10, 37, 106, 1)',
       name: '天智航',
-      desc: '国内第一台拥有完全自主知识产权的骨科机器人产品，现已由中信建投证券保荐并成功登陆科创板，股票代码688277.SH。'
-    },
-    {
-      headImg: '/product-jzzc.png',
-      color: 'rgba(0, 97, 68, 1)',
-      name: '京冶轴承',
-      desc: '国内唯一能够提供3MW以上风力发电轴承的公司，三峡集团、铁路总公司入股形成在海上风电轴承、高铁轴承的进口替代和独家合作，计划2012年申报科创板。'
-    },
-    {
-      headImg: '/product-hqxny.png',
-      color: 'rgba(146, 203, 227, 1)',
-      name: '惠强新能源',
-      desc: '新能源汽车动力电池隔膜生产商的头部企业，是比亚迪和宁德时代两家超一线动力电池厂的隔膜供应商。目前已全面开启上市工作，拟于2021年申报IPO。'
+      desc: '国内第一台拥有完全自主知识产权的骨科机器人产品，为中国医疗机器人开拓者，获得100余项专利、20余项国家级和省部级科研重点项目、是医疗机器人国家地方联合工程研究中心依托单位。现已由中信建投证券保荐并成功登陆科创板，股票代码688277.SH'
     },
     {
       headImg: '/product-njts.png',
       color: 'rgba(214, 0, 15, 1)',
       name: '南京天溯',
-      desc: '医院智慧管理领域龙头企业，是一家以“平台+生态+管家”模式帮助医院的运营管理实现数字化转型的平台型科技服务公司。投资仅两个月时间，估值已翻3倍。'
+      desc: '医院智慧管理领域龙头企业，是一家以“平台+生态+管家”模式帮助医院及公共事业单位的运营管理实现数字化转型的平台型科技服务公司，成功打造了：国家卫健委、北京协和医院，盛京医院等标杆项目，是成熟且具备IPO申报条件的企业。'
     },
     {
-      headImg: '/product-ljjqr.png',
+      headImg: '/product-bwy.png',
       color: 'rgba(65, 65, 65, 1)',
-      name: '乐聚机器人',
-      desc: '拥有领先的步态算法技术，人形机器人领域技术水平在波士顿动力、日本本田之后全球排名第三。曾获得腾讯、深创投持续投资，拥有强大的股东背景。获得李克强总理两次考察，多次登上央视舞台表演，作为国内行业唯一代表亮相平昌冬奥会北京8分钟。'
+      name: '百望云',
+      desc: '百望股份是一家为企业、政府及公共组织提供从销项开票、进项抵扣到纳税申报的涉税业务全案服务商，公司提供“智采、智链、智票、智税、智数”五大领域SaaS产品和服务，是助力产业互联网数字化变革的中国领先的数字商业平台，是成熟且具备IPO申报条件的企业。'
+    },
+    {
+      headImg: '/product-hqxny.png',
+      color: 'rgba(146, 203, 227, 1)',
+      name: '惠强新能源',
+      desc: '新能源汽车动力电池隔膜生产商的头部企业，在国内锂电池隔膜干法生产行业位居前列，跻身世界干法单拉隔膜制造领先行列。其核心产品一次成型三层共挤(PP/PP/PP&PP/PE/PP)高端动力隔膜为中国首创、世界领先。它是比亚迪和宁德时代两家超一线动力电池厂的隔膜供应商，是成熟且具备IPO申报条件的企业。'
     },
     {
       headImg: '/product-yhsd.png',
       color: 'rgba(146, 203, 227, 1)',
       name: '银河水滴',
-      desc: '银河水滴是步态分析全球引领者，公司行业地位为全球领先、国内唯一，当前持有及在申专利合计270余项，拥有全球最高的步态识别精度和全球最大的步态数据库作为技术支撑，并参与行业标准制定。'
+      desc: '银河水滴是步态分析全球引领者，公司行业地位为全球领先、国内唯一，当前持有及在申专利合计270余项，拥有全球最高的步态识别精度和全球最大的步态数据库作为技术支撑，并参与行业标准制定，是成熟且具备IPO申报条件的企业。'
+    },
+    {
+      headImg: '/product-ljjqr.png',
+      color: 'rgba(65, 65, 65, 1)',
+      name: '乐聚机器人',
+      desc: '拥有领先的步态算法技术，人形机器人领域技术水平在波士顿动力、日本本田之后全球排名第三。曾获得腾讯、深创投持续投资，拥有强大的股东背景。获得李克强总理两次考察，多次登上央视舞台表演，作为国内行业唯一代表亮相平昌冬奥会北京8分钟，为成熟且具备IPO申报条件的企业。'
+    },
+    {
+      headImg: '/product-jzzc.png',
+      color: 'rgba(0, 97, 68, 1)',
+      name: '京冶轴承',
+      desc: '国内唯一能够提供3MW以上风力发电轴承的公司，是国内为数不多的整套风电轴承供应商之一，公司风电轴承产品客户主要为大型央企、国企、上市公司等风电主机厂。三峡集团、铁路总公司入股形成在海上风电轴承、高铁轴承的进口替代和独家合作，为成熟且具备IPO申报条件的企业。'
+    },
+    {
+      headImg: '/product-ynkj.png',
+      color: 'rgba(146, 203, 227, 1)',
+      name: '元年科技',
+      desc: '国内成立时间最早的管理会计信息化服务公司，第一大股东为高瓴资本管理的基金。公司董事长是财政部首届管理会计咨询专家、中国会计学会信息化专业委员会副主任，为成熟且具备IPO申报条件的企业。'
     },
     {
       headImg: '/product-bsf.png',
       color: 'rgba(171, 181, 186, 1)',
       name: '百赛飞',
-      desc: '百赛飞是一家针对医用生物功能涂层全产业链的技术服务商，是全国首家集涂层液和涂覆设备一体的技术公司，公司产品和成套解决方案实现了对进口产品的替代和超越，改变国内行业企业一直依赖于国外企业并受制于人的局面。'
-    },
-    {
-      headImg: '/product-brswyl.png',
-      color: 'rgba(146, 203, 227, 1)',
-      name: '百迈生物医药',
-      desc: '公司主要针对肿瘤免疫治疗这一热点方向，开发创新药物制剂，提出了一种简便可控有效的策略在体产生肿瘤疫苗，有望显著增效PD1等免疫疗法，适用于各种实体瘤，普适性强，具有广阔的市场前景。计划明年底进入临床二期，三年内估值有望突破40亿元。'
+      desc: '百赛飞是一家针对医用生物功能涂层全产业链的技术服务商，基于创始人具有国际地位的学术造诣和核心团队二十多年生物材料表界面领域研究积累，涂层品类涵盖超润滑、抗凝血、抗菌、抗污、载药等多种功能并适用于各种医疗器械。公司产品和成套解决方案实现了对进口产品的替代和超越。'
     },
     {
       headImg: '/product-whsw.png',
@@ -100,16 +106,10 @@ export async function getStaticProps() {
       desc: '公司主要开发免疫领域基因诊断产品，包括：移植免疫产品、免疫疾病检测产品、药物精准使用、输血免疫检测产品，是国内唯一一家可提供全套移植诊断产品的公司，是国内唯一具备相关产品进口替代能力的公司。'
     },
     {
-      headImg: '/product-bwy.png',
-      color: 'rgba(65, 65, 65, 1)',
-      name: '百望云',
-      desc: '百望股份目前服务三大板块为大型集团客户提供从销项开票、进项抵扣到纳税申报的涉税业务全案服务。三大业务板块协同互联，形成了具有自主知识产权的核心技术体系，成为国内领先的全企业税务信息化解决方案提供商，公司业务范围覆盖中国、南美、东南亚等地区。'
-    },
-    {
-      headImg: '/product-ynkj.png',
+      headImg: '/product-brswyl.png',
       color: 'rgba(146, 203, 227, 1)',
-      name: '元年科技',
-      desc: '国内成立时间最早的管理会计信息化服务公司，大股东为高瓴资本管理的基金。公司董事长是财政部首届管理会计咨询专家、中国会计学会信息化专业委员会副主任，现已由中金保荐团队启动IPO相关工作。'
+      name: '百迈生物医药',
+      desc: '公司主要针对肿瘤免疫治疗这一热点方向，开发创新药物制剂，提出了一种简便可控有效的策略在体产生肿瘤疫苗，有望显著增效PD1等免疫疗法，适用于各种实体瘤，普适性强，具有广阔的市场前景，计划明年底进入临床二期。'
     },
     {
       headImg: '/product-dzf.png',
@@ -203,7 +203,7 @@ export default function Home({ teamData, productData, articleListType1, articleL
     <div className={styles.container}>
       <Head>
         <title>玖兆投资</title>
-        <meta name="description" content="玖兆康乾投资管理有限公司成立于2016年5月，在北京、苏州、大连、西安、南京、成都、长沙等地设有分支机构，目前旗下管理多支基金，实际管理资金规模超过30亿元人民币。" /> 
+        <meta name="description" content="玖兆康乾投资管理有限公司成立于2016年5月，在北京、南京、成都、西安、大连、深圳、上海等地设有分支机构，目前旗下管理多支基金，管理资金规模超过80亿元人民币。" /> 
         <meta name="keywords" content="玖兆投资" />
         <link rel="icon" href="/favicon.ico" />
       </Head>
@@ -222,10 +222,10 @@ export default function Home({ teamData, productData, articleListType1, articleL
             </div>
             <div id="navList" className={styles.navItemList}>
               <div id="nav-1" className={styles.navItem} >
-                投资策略
+                关于我们
               </div>
               <div id="nav-2" className={styles.navItem} >
-                团队介绍
+                管理团队
               </div>
               <div id="nav-3" className={styles.navItem} >
                 投资项目
@@ -234,7 +234,7 @@ export default function Home({ teamData, productData, articleListType1, articleL
                 玖兆动态
               </div>
               <div id="nav-5" className={styles.navItem} >
-                关于我们
+                联系我们
               </div>
             </div>
           </div>
@@ -245,13 +245,13 @@ export default function Home({ teamData, productData, articleListType1, articleL
                 <p className={styles.companyName}>玖兆投资</p>
                 <p className={styles.companyDesc1}>经玖至兆 为您投资</p>
                 <p className={styles.companyDesc2}>玖兆康乾投资管理有限公司成立于2016年5月，在北京、南京、成都、西安、大连、深圳、上海等地设有分支机构</p>
-                <p className={styles.companyDesc2}>目前旗下管理多支基金，实际管理资金规模超过50亿元人民币。</p>
+                <p className={styles.companyDesc2}>目前旗下管理多支基金，管理资金规模超过80亿元人民币。</p>
               </div>
           </div>
           <div id="nav-1-content" className={styles.touzicelue}>
             <div className={styles.touzicelueTitle}>
               <div style={{zIndex:9, height: '20px',background: '#E1C280'}} className={styles.touzicelueTitleBg}></div>
-              <div style={{zIndex:10, height: '52px'}} className={styles.touzicelueTitleBg}>投资策略</div>
+              <div style={{zIndex:10, height: '52px'}} className={styles.touzicelueTitleBg}>关于我们</div>
             </div>
             <div className={styles.touzicelueImageList}>
               <Image
@@ -274,7 +274,8 @@ export default function Home({ teamData, productData, articleListType1, articleL
               />
             </div>
             <div className={styles.touzicelueContent}>
-              <p>在投资策略上，公司主要围绕硬科技领域项目开展投资，专注于高端装备制造、人工智能大数据、生物医药大健康、节能环保新材料、新一代信息技术、军民融合等高成长的新兴产业的投资及并购，投资风格是“精品+赋能+重仓”，核心优势是“专业精深+价值投资+全面赋能”。前期筛选优质的投资项目，后续为被投资企业提供专业、全面、管家式的投行服务，进行深度赋能。 </p><p style={{marginTop: '40px'}}>公司主要围绕《中国制造2025》、《国民经济和社会发展第十四个五年规划和2035年远景目标纲要》确定的方向以及我国在关键领域存在的短板和不足，重点投资于高端装备制造、人工智能与大数据、生物医药大健康、新能源新材料、新一代信息技术、军民融合等领域能够实现进口替代、自主可控、国际引领的项目。”</p>
+              <p>在投资策略上，公司主要围绕硬科技、大健康领域开展投资，投资风格是“精品+赋能+重仓”，核心优势是“专业精深+价值投资+全面赋能”。前期筛选优质的投资项目，后续为被投资企业提供专业、全面、管家式的投行服务，进行深度赋能。  </p>
+              <p style={{marginTop: '40px'}}>公司主要围绕《中国制造2025》、《国民经济和社会发展第十四个五年规划和2035年远景目标纲要》确定的方向以及我国在关键领域存在的短板和不足，重点投资于高端装备制造、人工智能与大数据、生物医药大健康、新能源新材料、新一代信息技术、军民融合等领域能够实现进口替代、自主可控、国际引领的项目。”</p>
             </div>
             <div className={styles.touzicelueStarList}>
               {
@@ -291,7 +292,7 @@ export default function Home({ teamData, productData, articleListType1, articleL
           <div id="nav-2-content" className={styles.teamIntro}>
             <div className={styles.touzicelueTitle}>
               <div style={{zIndex:9, height: '20px',background: '#E1C280'}} className={styles.touzicelueTitleBg}></div>
-              <div style={{zIndex:10, height: '52px', color: '#FFF'}} className={styles.touzicelueTitleBg}>团队介绍</div>
+              <div style={{zIndex:10, height: '52px', color: '#FFF'}} className={styles.touzicelueTitleBg}>管理团队</div>
             </div>
             <div className={styles.teamList}>
               {
@@ -330,10 +331,22 @@ export default function Home({ teamData, productData, articleListType1, articleL
           <div id="nav-4-content" className={styles.news}>
             <div  className={styles.newsContent + ' ' +styles.newsContent1200}>
               <div className={styles.newsTypeTitle}>
-                <div>玖兆精选</div>
                 <div>项目动态</div>
+                <div>玖兆精选</div>
               </div>
               <div className={styles.mixnewsContent}>
+                <div className={styles.dongtaiContent}>
+                  {
+                    articleListType2.map((t) =>{if(t.TYPE_NAME==='项目动态') { return <Link key={t.id} href={`/post/${t.id}`}><div className={styles.postItem}>
+                    <img src={t.IMG}/>
+                    <div className={styles.postItemContent}>
+                      <p className={styles.postItemCTitle}>{t.TITLE}</p>
+                      <p className={styles.postItemCDesc}>{t.DESC}</p>
+                      <p className={styles.postItemCTime}>{t.CREATE_TIME}</p>
+                    </div>
+                  </div></Link>} else {return ''}})
+                  }
+                </div>
                 <div className={styles.jingxuanContent}>
                   {
                     articleListType1.map((t) =>{if(t.TYPE_NAME==='玖兆精选') { return <Link key={t.id} href={`/post/${t.id}`}><div className={styles.postItem}>
@@ -347,26 +360,15 @@ export default function Home({ teamData, productData, articleListType1, articleL
                   }
                   
                 </div>
-                <div className={styles.dongtaiContent}>
-                  {
-                    articleListType2.map((t) =>{if(t.TYPE_NAME==='项目动态') { return <Link key={t.id} href={`/post/${t.id}`}><div className={styles.postItem}>
-                    <img src={t.IMG}/>
-                    <div className={styles.postItemContent}>
-                      <p className={styles.postItemCTitle}>{t.TITLE}</p>
-                      <p className={styles.postItemCDesc}>{t.DESC}</p>
-                      <p className={styles.postItemCTime}>{t.CREATE_TIME}</p>
-                    </div>
-                  </div></Link>} else {return ''}})
-                  }
-                </div>
               </div>
             </div>
             <div  className={styles.newsContent + ' ' +styles.newsContent900}>
               <div className={styles.mixnewsContent}>
-                <div className={styles.jingxuanContent}>
-                  <div>玖兆精选</div>
+                
+                <div className={styles.dongtaiContent}>
+                  <div>项目动态</div>
                   {
-                    articleListType1.map((t) =><Link key={t.id} href={`/post/${t.id}`}>
+                    articleListType2.map((t) =><Link key={t.id} href={`/post/${t.id}`}>
                     <div  className={styles.postItem}>
                     <img src={t.IMG}/>
                     <div className={styles.postItemContent}>
@@ -377,10 +379,10 @@ export default function Home({ teamData, productData, articleListType1, articleL
                   </div></Link>)
                   }
                 </div>
-                <div className={styles.dongtaiContent}>
-                  <div>项目动态</div>
+                <div className={styles.jingxuanContent}>
+                  <div>玖兆精选</div>
                   {
-                    articleListType2.map((t) =><Link key={t.id} href={`/post/${t.id}`}>
+                    articleListType1.map((t) =><Link key={t.id} href={`/post/${t.id}`}>
                     <div  className={styles.postItem}>
                     <img src={t.IMG}/>
                     <div className={styles.postItemContent}>
@@ -399,7 +401,7 @@ export default function Home({ teamData, productData, articleListType1, articleL
               <div style={{zIndex:9, height: '20px',background: '#E1C280'}} className={styles.touzicelueTitleBg}></div>
               <div style={{zIndex:10, height: '52px', color: '#FFF'}} className={styles.touzicelueTitleBg}>联系我们</div>
             </div>
-            <p className={styles.lianxiwomenTel}>联系电话：010-53398289 <span>邮箱：zhaoling@jzcap.com</span></p>
+            <p className={styles.lianxiwomenTel}>联系电话：010-53398289 <span>邮箱：jiuzhaotouzi@jzcap.com</span></p>
             <div className={styles.lianxiwomendiv}></div>
               <div className={styles.lianxiwomenContent}>
                 <div className={styles.lianxiwomenOther} style={{margin: '0 58px'}}>

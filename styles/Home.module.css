@@ -154,6 +154,7 @@
   font-weight: 400;
   color: #333333;
   line-height: 42px;
+  text-indent: 50px;
 }
 .touzicelueStarList {
   display: flex;
@@ -598,6 +599,7 @@
   .touzicelueContent p {
     font-size: 14px;
     line-height: 28px;
+    text-indent: 32px;
   }
   .news {
     padding-bottom: 40px;
