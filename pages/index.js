@@ -2,6 +2,7 @@ import Head from 'next/head'
 import Image from 'next/image'
 import styles from '../styles/Home.module.css'
 import Script from 'next/script'
+import Link from 'next/link'
 
 export async function getStaticProps() {
   // const allPosts = await getAllPostsForHome(preview)
@@ -117,12 +118,47 @@ export async function getStaticProps() {
       desc: '传统财税到智能财税行业转型升级的引领者。集团在多个一二线城市设有超过10个控股子公司，公司拥有100多项软件与专利技术，500多个服务机构，服务团队人数超过一万两千多人，业务覆盖全国400+城市，已与全国100+政府园区展开合作。'
     }
   ]
+
+  function dateFormat(fmt, date) {
+      let ret;
+      const opt = {
+          "Y+": date.getFullYear().toString(),        // 年
+          "m+": (date.getMonth() + 1).toString(),     // 月
+          "d+": date.getDate().toString(),            // 日
+          "H+": date.getHours().toString(),           // 时
+          "M+": date.getMinutes().toString(),         // 分
+          "S+": date.getSeconds().toString()          // 秒
+          // 有其他格式化字符需求可以继续添加，必须转化成字符串
+      };
+      for (let k in opt) {
+          ret = new RegExp("(" + k + ")").exec(fmt);
+          if (ret) {
+              fmt = fmt.replace(ret[1], (ret[1].length == 1) ? (opt[k]) : (opt[k].padStart(ret[1].length, "0")))
+          };
+      };
+      return fmt;
+  }
+  const res = await fetch(`http://127.0.0.1:7001/api/getArticleList`)
+  const data = await res.json()
+  let articleListType1 = [];
+  let articleListType2 = [];
+  data.data.articleList.map(t=>{
+    t.IMG = 'http://141.164.38.217' + t.IMG
+    t.CREATE_TIME = dateFormat("YYYY.mm.dd", new Date(t.CREATE_TIME))
+    if (t.TYPE_NAME == '玖兆精选' && articleListType1.length < 2) {
+      articleListType1.push(t)
+    }
+    if (t.TYPE_NAME == '项目动态' && articleListType2.length < 2) {
+      articleListType2.push(t)
+    }
+  })
+  const articleList = data.data.articleList
   return {
-    props: { teamData, productData},
+    props: { teamData, productData, articleListType1, articleListType2},
   }
 }
 
-export default function Home({ teamData, productData}) {
+export default function Home({ teamData, productData, articleListType1, articleListType2}) {
   let state = {
     pre: 'nav-1'
   }
@@ -296,40 +332,29 @@ export default function Home({ teamData, productData}) {
               </div>
               <div className={styles.mixnewsContent}>
                 <div className={styles.jingxuanContent}>
-                  <div className={styles.postItem}>
-                    <img src='/精选1.png'/>
+                  {
+                    articleListType1.map((t) =>{if(t.TYPE_NAME==='玖兆精选') { return <Link key={t.id} href={`/post/${t.id}`}><div className={styles.postItem}>
+                    <img src={t.IMG}/>
                     <div className={styles.postItemContent}>
-                      <p className={styles.postItemCTitle}>玖兆投资公益在行动</p>
-                      <p className={styles.postItemCDesc}>2021年7月24日为支持环北京的张家口康宝县教育公益事业的发展，玖兆投资董事长沈洪利带领公司同事一行赴康保县芦家营乡开展了助学扶贫公益活动。 </p>
-                      <p className={styles.postItemCTime}>2021.08.22</p>
+                      <p className={styles.postItemCTitle}>{t.TITLE}</p>
+                      <p className={styles.postItemCDesc}>{t.DESC}</p>
+                      <p className={styles.postItemCTime}>{t.CREATE_TIME}</p>
                     </div>
-                  </div>
-                  <div className={styles.postItem}>
-                    <img src='/精选1.png'/>
-                    <div className={styles.postItemContent}>
-                      <p className={styles.postItemCTitle}>玖兆投资公益在行动</p>
-                      <p className={styles.postItemCDesc}>2021年7月24日为支持环北京的张家口康宝县教育公益事业的发展，玖兆投资董事长沈洪利带领公司同事一行赴康保县芦家营乡开展了助学扶贫公益活动。 </p>
-                      <p className={styles.postItemCTime}>2021.08.22</p>
-                    </div>
-                  </div>
+                  </div></Link>} else {return ''}})
+                  }
+                  
                 </div>
                 <div className={styles.dongtaiContent}>
-                  <div className={styles.postItem}>
-                    <img src='/精选1.png'/>
+                  {
+                    articleListType2.map((t) =>{if(t.TYPE_NAME==='项目动态') { return <Link key={t.id} href={`/post/${t.id}`}><div className={styles.postItem}>
+                    <img src={t.IMG}/>
                     <div className={styles.postItemContent}>
-                      <p className={styles.postItemCTitle}>玖兆投资公益在行动</p>
-                      <p className={styles.postItemCDesc}>2021年7月24日为支持环北京的张家口康宝县教育公益事业的发展，玖兆投资董事长沈洪利带领公司同事一行赴康保县芦家营乡开展了助学扶贫公益活动。 </p>
-                      <p className={styles.postItemCTime}>2021.08.22</p>
+                      <p className={styles.postItemCTitle}>{t.TITLE}</p>
+                      <p className={styles.postItemCDesc}>{t.DESC}</p>
+                      <p className={styles.postItemCTime}>{t.CREATE_TIME}</p>
                     </div>
-                  </div>
-                  <div className={styles.postItem}>
-                    <img src='/精选1.png'/>
-                    <div className={styles.postItemContent}>
-                      <p className={styles.postItemCTitle}>玖兆投资公益在行动</p>
-                      <p className={styles.postItemCDesc}>2021年7月24日为支持环北京的张家口康宝县教育公益事业的发展，玖兆投资董事长沈洪利带领公司同事一行赴康保县芦家营乡开展了助学扶贫公益活动。 </p>
-                      <p className={styles.postItemCTime}>2021.08.22</p>
-                    </div>
-                  </div>
+                  </div></Link>} else {return ''}})
+                  }
                 </div>
               </div>
             </div>
@@ -337,25 +362,33 @@ export default function Home({ teamData, productData}) {
               <div className={styles.mixnewsContent}>
                 <div className={styles.jingxuanContent}>
                   <div>玖兆精选</div>
-                  <div className={styles.postItem}>
-                    <img src='/精选1.png'/>
+                  {
+                    articleListType1.map((t) =>{if(t.TYPE_NAME==='玖兆精选') { return 
+                      <Link key={t.id} href={`/post/${t.id}`}>
+                    <div  className={styles.postItem}>
+                    <img src={t.IMG}/>
                     <div className={styles.postItemContent}>
-                      <p className={styles.postItemCTitle}>玖兆投资公益在行动</p>
-                      <p className={styles.postItemCDesc}>2021年7月24日为支持环北京的张家口康宝县教育公益事业的发展，玖兆投资董事长沈洪利带领公司同事一行赴康保县芦家营乡开展了助学扶贫公益活动。 </p>
-                      <p className={styles.postItemCTime}>2021.08.22</p>
+                      <p className={styles.postItemCTitle}>{t.TITLE}</p>
+                      <p className={styles.postItemCDesc}>{t.DESC}</p>
+                      <p className={styles.postItemCTime}>{t.CREATE_TIME}</p>
                     </div>
-                  </div>
+                  </div></Link>} else {return ''}})
+                  }
                 </div>
                 <div className={styles.dongtaiContent}>
                   <div>项目动态</div>
-                  <div className={styles.postItem}>
-                    <img src='/精选1.png'/>
+                  {
+                    articleListType2.map((t) =>{if(t.TYPE_NAME==='项目动态') { return 
+                      <Link key={t.id} href={`/post/${t.id}`}>
+                    <div  className={styles.postItem}>
+                    <img src={t.IMG}/>
                     <div className={styles.postItemContent}>
-                      <p className={styles.postItemCTitle}>玖兆投资公益在行动</p>
-                      <p className={styles.postItemCDesc}>2021年7月24日为支持环北京的张家口康宝县教育公益事业的发展，玖兆投资董事长沈洪利带领公司同事一行赴康保县芦家营乡开展了助学扶贫公益活动。 </p>
-                      <p className={styles.postItemCTime}>2021.08.22</p>
+                      <p className={styles.postItemCTitle}>{t.TITLE}</p>
+                      <p className={styles.postItemCDesc}>{t.DESC}</p>
+                      <p className={styles.postItemCTime}>{t.CREATE_TIME}</p>
                     </div>
-                  </div>
+                  </div></Link>} else {return ''}})
+                  }
                 </div>
               </div>
             </div>

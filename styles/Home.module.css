@@ -342,6 +342,7 @@
   flex-direction: row;
   justify-content: flex-start;
   align-items: flex-start;
+  cursor: pointer;
 }
 .mixnewsContent div.postItem:last-child {
   margin-top: 39px;
@@ -362,12 +363,26 @@
 .mixnewsContent div.postItem .postItemContent .postItemCTitle {
   color: rgba(208, 159, 38, 1);
   font-size: 18px;
+  text-overflow: -o-ellipsis-lastline;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  line-clamp: 1;
+  -webkit-box-orient: vertical;
 }
 .mixnewsContent div.postItem .postItemContent .postItemCDesc {
   color: rgba(34, 35, 40, 1);
   font-size: 14px;
   line-height: 20px;
   margin-top: 20px;
+  text-overflow: -o-ellipsis-lastline;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  -webkit-box-orient: vertical;
 }
 .mixnewsContent div.postItem .postItemContent .postItemCTime {
   color: rgba(34, 35, 40, 1);
@@ -381,7 +396,7 @@
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  background: url('/background3.png') no-repeat;
+  background: url('/background3.jpg') no-repeat;
   background-position: center;
   background-size: 100% 100%;
   padding: 6vh 0;
