@@ -1,4 +1,5 @@
 import Head from 'next/head'
+import Image from 'next/image'
 import styles from '../styles/Home.module.css'
 import Script from 'next/script'
 import Link from 'next/link'
@@ -259,9 +260,24 @@ export default function Home({ teamData, productData, articleListType1, articleL
               <div style={{zIndex:10, height: '52px'}} className={styles.touzicelueTitleBg + ' wow fadeInUp'} data-wow-duration="1.5s" data-wow-delay="0s">关于我们</div>
             </div>
             <div className={styles.touzicelueImageList + ' wow flipInX'} data-wow-duration="1.5s" data-wow-delay="0s">
-              <img width="130" height="130" src="/touzicelue.png" />
-              <img width="130" height="130" src="/touzicelue2.png" />
-              <img width="130" height="130" src="/touzicelue3.png" />
+              <Image
+                  src="/touzicelue.png"
+                  alt="Picture of the touzicelue"
+                  width={130}
+                  height={130}
+                />
+              <Image
+                src="/touzicelue2.png"
+                alt="Picture of the touzicelue"
+                width={130}
+                height={130}
+              />
+              <Image
+                src="/touzicelue3.png"
+                alt="Picture of the touzicelue"
+                width={130}
+                height={130}
+              />
             </div>
             <div className={styles.touzicelueContent + ' wow zoomInRight'} data-wow-duration="2s" data-wow-delay="0s">
               <p>在投资策略上，公司主要围绕硬科技、大健康领域开展投资，投资风格是“精品+赋能+重仓”，核心优势是“专业精深+价值投资+全面赋能”。前期筛选优质的投资项目，后续为被投资企业提供专业、全面、管家式的投行服务，进行深度赋能。  </p>
@@ -269,7 +285,13 @@ export default function Home({ teamData, productData, articleListType1, articleL
             </div>
             <div className={styles.touzicelueStarList  + ' wow rollIn'} data-wow-duration="2s" data-wow-delay="0s">
               {
-                [0,1,2,3,4].map((number) =><img key={number} width="22" height="22" src="/StarIcon.png" />)
+                [0,1,2,3,4].map((number) =><Image
+                  key={number}
+                  src="/StarIcon.png"
+                  alt="Picture of the touzicelue"
+                  width={22}
+                  height={22}
+                />)
               }
             </div>
           </div>
@@ -281,7 +303,13 @@ export default function Home({ teamData, productData, articleListType1, articleL
             <div className={styles.teamList}>
               {
                 teamData.map((t) =><div key={t.name} className={styles.teamItem}>
-                  <img className={styles.teamHeadImg + ' wow flipInX'} data-wow-duration="1.5s" data-wow-delay="0s" width="119" height="119" src={t.headImg} />
+                  <Image
+                    className={styles.teamHeadImg + ' wow flipInX'} data-wow-duration="1.5s" data-wow-delay="0s"
+                    src={t.headImg}
+                    alt="Picture of the touzicelue"
+                    width={119}
+                    height={119}
+                  />
                   <p className={styles.teamName+ ' wow fadeInUp'} data-wow-duration="1.5s" data-wow-delay="0s">{t.name}</p>
                   <p className={styles.teamTag+ ' wow fadeInUp'} data-wow-duration="1.5s" data-wow-delay="0s">{t.tag}</p>
                   <p className={styles.teamDesc+ ' wow fadeInUp'} data-wow-duration="1.5s" data-wow-delay="0s">{t.desc}</p>
