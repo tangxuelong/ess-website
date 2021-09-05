@@ -179,7 +179,7 @@ export default function Home({ teamData, productData, articleListType1, articleL
     state.pre = evtId;
     addColor();
   }
-  let InitNav = ()=> {
+  let InitNav = (clickName)=> {
     let list = ['nav-0-content','nav-1-content','nav-2-content','nav-3-content','nav-4-content','nav-5-content']
     list.forEach((e,index)=>{
       let scrollTop = document.documentElement.scrollTop || window.pageYOffset || document.body.scrollTop;
@@ -199,6 +199,11 @@ export default function Home({ teamData, productData, articleListType1, articleL
       }
     })
   }
+  let getUrlParams = (name)=>{
+    var reg = new RegExp("(^|&)" + name + "=([^&]*)(&|$)");    //构造一个含有目标参数（name）的正则表达式。
+    var r = window.location.search.substr(1).match(reg);   // 用这则表达式筛选出含有目标参数(name)的 r。
+    if (r != null) return unescape(r[2]); return null;              //返回参数值。
+  }
   return (
     <div className={styles.container}>
       <Head>
@@ -206,6 +211,7 @@ export default function Home({ teamData, productData, articleListType1, articleL
         <meta name="description" content="玖兆康乾投资管理有限公司成立于2016年5月，在北京、南京、成都、西安、大连、深圳、上海等地设有分支机构，目前旗下管理多支基金，管理资金规模超过80亿元人民币。" /> 
         <meta name="keywords" content="玖兆投资" />
         <link rel="icon" href="/favicon.ico" />
+        <link rel="stylesheet" href="/animate.min.css" />
       </Head>
 
       <main className={styles.main}>
@@ -242,18 +248,18 @@ export default function Home({ teamData, productData, articleListType1, articleL
         <div className={styles.viewConent}>
           <div id="nav-0-content" className={styles.banner}>
               <div className={styles.bannerContent}>
-                <p className={styles.companyName}>玖兆投资</p>
-                <p className={styles.companyDesc1}>经玖至兆 为您投资</p>
-                <p className={styles.companyDesc2}>玖兆康乾投资管理有限公司成立于2016年5月，在北京、南京、成都、西安、大连、深圳、上海等地设有分支机构</p>
-                <p className={styles.companyDesc2}>目前旗下管理多支基金，管理资金规模超过80亿元人民币。</p>
+                <p className={styles.companyName + ' wow fadeInRightBig'}  data-wow-duration="1s" data-wow-delay="0s">玖兆投资</p>
+                <p className={styles.companyDesc1 + ' wow fadeInRightBig'} data-wow-duration="1.5s" data-wow-delay="0s">经玖至兆 为您投资</p>
+                <p className={styles.companyDesc2 + ' wow fadeInRightBig'} data-wow-duration="1.5s" data-wow-delay="0s">玖兆康乾投资管理有限公司成立于2016年5月，在北京、南京、成都、西安、大连、深圳、上海等地设有分支机构</p>
+                <p className={styles.companyDesc2 + ' wow fadeInRightBig'} data-wow-duration="1.5s" data-wow-delay="0s">目前旗下管理多支基金，管理资金规模超过80亿元人民币。</p>
               </div>
           </div>
           <div id="nav-1-content" className={styles.touzicelue}>
             <div className={styles.touzicelueTitle}>
               <div style={{zIndex:9, height: '20px',background: '#E1C280'}} className={styles.touzicelueTitleBg}></div>
-              <div style={{zIndex:10, height: '52px'}} className={styles.touzicelueTitleBg}>关于我们</div>
+              <div style={{zIndex:10, height: '52px'}} className={styles.touzicelueTitleBg + ' wow fadeInUp'} data-wow-duration="1.5s" data-wow-delay="0s">关于我们</div>
             </div>
-            <div className={styles.touzicelueImageList}>
+            <div className={styles.touzicelueImageList + ' wow flipInX'} data-wow-duration="1.5s" data-wow-delay="0s">
               <Image
                   src="/touzicelue.png"
                   alt="Picture of the touzicelue"
@@ -273,11 +279,11 @@ export default function Home({ teamData, productData, articleListType1, articleL
                 height={130}
               />
             </div>
-            <div className={styles.touzicelueContent}>
+            <div className={styles.touzicelueContent + ' wow zoomInRight'} data-wow-duration="2s" data-wow-delay="0s">
               <p>在投资策略上，公司主要围绕硬科技、大健康领域开展投资，投资风格是“精品+赋能+重仓”，核心优势是“专业精深+价值投资+全面赋能”。前期筛选优质的投资项目，后续为被投资企业提供专业、全面、管家式的投行服务，进行深度赋能。  </p>
               <p style={{marginTop: '40px'}}>公司主要围绕《中国制造2025》、《国民经济和社会发展第十四个五年规划和2035年远景目标纲要》确定的方向以及我国在关键领域存在的短板和不足，重点投资于高端装备制造、人工智能与大数据、生物医药大健康、新能源新材料、新一代信息技术、军民融合等领域能够实现进口替代、自主可控、国际引领的项目。”</p>
             </div>
-            <div className={styles.touzicelueStarList}>
+            <div className={styles.touzicelueStarList  + ' wow rollIn'} data-wow-duration="2s" data-wow-delay="0s">
               {
                 [0,1,2,3,4].map((number) =><Image
                   key={number}
@@ -292,21 +298,21 @@ export default function Home({ teamData, productData, articleListType1, articleL
           <div id="nav-2-content" className={styles.teamIntro}>
             <div className={styles.touzicelueTitle}>
               <div style={{zIndex:9, height: '20px',background: '#E1C280'}} className={styles.touzicelueTitleBg}></div>
-              <div style={{zIndex:10, height: '52px', color: '#FFF'}} className={styles.touzicelueTitleBg}>管理团队</div>
+              <div style={{zIndex:10, height: '52px', color: '#FFF'}} className={styles.touzicelueTitleBg + ' wow fadeInUp'} data-wow-duration="1.5s" data-wow-delay="0s">管理团队</div>
             </div>
             <div className={styles.teamList}>
               {
                 teamData.map((t) =><div key={t.name} className={styles.teamItem}>
                   <Image
-                    className={styles.teamHeadImg}
+                    className={styles.teamHeadImg + ' wow flipInX'} data-wow-duration="1.5s" data-wow-delay="0s"
                     src={t.headImg}
                     alt="Picture of the touzicelue"
                     width={119}
                     height={119}
                   />
-                  <p className={styles.teamName}>{t.name}</p>
-                  <p className={styles.teamTag}>{t.tag}</p>
-                  <p className={styles.teamDesc}>{t.desc}</p>
+                  <p className={styles.teamName+ ' wow fadeInUp'} data-wow-duration="1.5s" data-wow-delay="0s">{t.name}</p>
+                  <p className={styles.teamTag+ ' wow fadeInUp'} data-wow-duration="1.5s" data-wow-delay="0s">{t.tag}</p>
+                  <p className={styles.teamDesc+ ' wow fadeInUp'} data-wow-duration="1.5s" data-wow-delay="0s">{t.desc}</p>
                 </div>)
               }
             </div>
@@ -314,11 +320,11 @@ export default function Home({ teamData, productData, articleListType1, articleL
           <div id="nav-3-content" className={styles.touzixiangmu}>
             <div className={styles.touzicelueTitle}>
               <div style={{zIndex:9, height: '20px',background: '#E1C280'}} className={styles.touzicelueTitleBg}></div>
-              <div style={{zIndex:10, height: '52px'}} className={styles.touzicelueTitleBg}>投资项目</div>
+              <div style={{zIndex:10, height: '52px'}} className={styles.touzicelueTitleBg + ' wow fadeInUp'} data-wow-duration="1.5s" data-wow-delay="0s">投资项目</div>
             </div>
             <div className={styles.productList}>
               {
-                productData.map((t) =><div key={t.name}  className={styles.productItem}>
+                productData.map((t) =><div key={t.name}  className={styles.productItem+ ' wow rotateInUpLeft'} data-wow-duration="1.5s" data-wow-delay="0s">
                   <div className={styles.productImg} style={{background: t.color}}><img src={t.headImg} /></div>
                   <div className={styles.productContent}>
                     <p className={styles.productName}>{t.name}</p>
@@ -330,11 +336,11 @@ export default function Home({ teamData, productData, articleListType1, articleL
           </div>
           <div id="nav-4-content" className={styles.news}>
             <div  className={styles.newsContent + ' ' +styles.newsContent1200}>
-              <div className={styles.newsTypeTitle}>
+              <div className={styles.newsTypeTitle+ ' wow bounceInUp'} data-wow-duration="1.5s" data-wow-delay="0s">
                 <div>项目动态</div>
                 <div>玖兆精选</div>
               </div>
-              <div className={styles.mixnewsContent}>
+              <div className={styles.mixnewsContent + ' wow bounceInUp'} data-wow-duration="1.5s" data-wow-delay="0s">
                 <div className={styles.dongtaiContent}>
                   {
                     articleListType2.map((t) =>{if(t.TYPE_NAME==='项目动态') { return <Link key={t.id} href={`/post/${t.id}`}><div className={styles.postItem}>
@@ -399,11 +405,11 @@ export default function Home({ teamData, productData, articleListType1, articleL
           <div id="nav-5-content" className={styles.lianxiwomen}>
             <div className={styles.touzicelueTitle}>
               <div style={{zIndex:9, height: '20px',background: '#E1C280'}} className={styles.touzicelueTitleBg}></div>
-              <div style={{zIndex:10, height: '52px', color: '#FFF'}} className={styles.touzicelueTitleBg}>联系我们</div>
+              <div style={{zIndex:10, height: '52px', color: '#FFF'}} className={styles.touzicelueTitleBg + ' wow fadeInUp'} data-wow-duration="1.5s" data-wow-delay="0s">联系我们</div>
             </div>
-            <p className={styles.lianxiwomenTel}>联系电话：010-53398289 <span>邮箱：jiuzhaotouzi@jzcap.com</span></p>
-            <div className={styles.lianxiwomendiv}></div>
-              <div className={styles.lianxiwomenContent}>
+            <p className={styles.lianxiwomenTel + ' wow fadeInUp'} data-wow-duration="1.5s" data-wow-delay="0s">联系电话：010-53398289 <span>邮箱：jiuzhaotouzi@jzcap.com</span></p>
+            <div className={styles.lianxiwomendiv + ' wow fadeInUp'} data-wow-duration="1.5s" data-wow-delay="0s"></div>
+              <div className={styles.lianxiwomenContent + ' wow fadeInUp'} data-wow-duration="1.5s" data-wow-delay="0s">
                 <div className={styles.lianxiwomenOther} style={{margin: '0 58px'}}>
                   <div style={{fontSize: '18px', marginBottom: '40px'}}>办公地址</div>
                   <div style={{fontSize: '15px', lineHeight: '15px'}}>
@@ -416,7 +422,7 @@ export default function Home({ teamData, productData, articleListType1, articleL
                      <p>上海：上海市虹口区东大名路501号白玉兰广场办公楼</p>
                   </div>
                 </div>
-                <div className={styles.lianxiwomenOther} style={{margin: '0 58px'}}>
+                <div className={styles.lianxiwomenOther + ' wow fadeInUp'} data-wow-duration="1.5s" data-wow-delay="0s" style={{margin: '0 58px'}}>
                   <div style={{fontSize: '18px', marginBottom: '40px'}}>官方公众号</div>
                   <div className="wechat">
                     <img src='/wechat.png' />
@@ -424,13 +430,28 @@ export default function Home({ teamData, productData, articleListType1, articleL
                 </div>
               </div>
           </div>
-          <div className='footerCopyRight'>
+          <div className='footerCopyRight wow fadeInUp' data-wow-duration="0.5s" data-wow-delay="0s">
           Copyright (©) 2020 由 玖兆投资 提供技术支持!
           </div>
           <Script
             id="stripe-js"
             src="/jquery.min.js"
             onLoad={() => {
+              if(getUrlParams('click')) {
+                const offsetTop = document.getElementById(getUrlParams('click') + '-content').offsetTop;
+                let navHeight = 100;
+                if (window.screen.width < 768) {
+                  navHeight = 54;
+                }
+                let target = offsetTop - navHeight;
+                $("html,body").animate({scrollTop: target}, 400, function() {
+                    $(window).on('scroll', InitNav);
+                    if (window.screen.width < 768) {
+                      document.getElementById('navList').style.display = 'none';
+                    }
+                });
+                window.history.replaceState({},document.title,location.pathname);
+              }
               InitNav() // 初始化应该亮哪个
               let list = ['nav-0','nav-1','nav-2','nav-3','nav-4','nav-5']
               $(window).on('scroll', InitNav);
@@ -466,6 +487,20 @@ export default function Home({ teamData, productData, articleListType1, articleL
               }
               
             }}
+          />
+          <Script
+            id="wow-js"
+            src="/wow.min.js"
+            onLoad={() => {
+              var wow = new WOW({
+                  boxClass: 'wow',
+                  animateClass: 'animated',
+                  offset: 0,
+                  mobile: true,
+                  live: true
+              });
+              wow.init();
+            }} 
           />
         </div>
       </main>

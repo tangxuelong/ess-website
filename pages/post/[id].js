@@ -24,9 +24,24 @@ function Blog({ posts , preArtile, nextArtile, postsList}) {
             };
         };
         return fmt;
-    }
+      }
+    let initPage = ()=>{let list = ['nav-0','nav-1','nav-2','nav-3','nav-4','nav-5']
+        list.forEach((e,index)=>{
+          // 绑定点击事件
+          document.getElementById(e).onclick=(event)=>{
+            window.location.href = `/?click=${e}`
+          };  
+        })
+        document.getElementById('navMenus').onclick=(event)=>{
+          if (document.getElementById('navList').style.display == 'none') {
+            document.getElementById('navList').style.display = 'flex';
+          } else {
+            document.getElementById('navList').style.display = 'none';
+          }
+          
+      }}
     return (
-      <div className={styles.container}>
+      <div className={styles.container} onLoad={initPage}>
         <Head>
           <title>玖兆投资</title>
           <meta name="description" content="玖兆康乾投资管理有限公司成立于2016年5月，在北京、苏州、大连、西安、南京、成都、长沙等地设有分支机构，目前旗下管理多支基金，实际管理资金规模超过30亿元人民币。" /> 
@@ -132,6 +147,28 @@ function Blog({ posts , preArtile, nextArtile, postsList}) {
         <div className='footerCopyRight'>
           Copyright (©) 2020 由 玖兆投资 提供技术支持!
         </div>
+        <Script
+            id="stripe-js"
+            src="/jquery.min.js"
+            onLoad={() => {
+              let list = ['nav-0','nav-1','nav-2','nav-3','nav-4','nav-5']
+              list.forEach((e,index)=>{
+                // 绑定点击事件
+                document.getElementById(e).onclick=(event)=>{
+                  window.location.href = `/?click=${e}`
+                };  
+              })
+              document.getElementById('navMenus').onclick=(event)=>{
+                if (document.getElementById('navList').style.display == 'none') {
+                  document.getElementById('navList').style.display = 'flex';
+                } else {
+                  document.getElementById('navList').style.display = 'none';
+                }
+                
+              }
+              
+            }}
+          />
       </div>
     )
   }

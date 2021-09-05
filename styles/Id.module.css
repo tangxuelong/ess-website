@@ -1,8 +1,9 @@
 .banner {
   width: 100%;
-  max-height: 600px;
+  padding-top: 100px;
 }
 .banner img{
+  max-height: 600px;
   width: 100%;
   display: block;
 }
@@ -255,5 +256,8 @@
     line-height: 18px;
     height: 45px;
     padding: 5px;
+  }
+  .banner {
+    padding-top: 54px;
   }
 }
