@@ -496,7 +496,7 @@ export default function Home({ teamData, productData, articleListType1, articleL
                   boxClass: 'wow',
                   animateClass: 'animated',
                   offset: 0,
-                  mobile: true,
+                  mobile: false,
                   live: true
               });
               wow.init();
