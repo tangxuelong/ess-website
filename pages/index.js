@@ -183,6 +183,9 @@ export default function Home({ teamData, productData, articleListType1, articleL
     let list = ['nav-0-content','nav-1-content','nav-2-content','nav-3-content','nav-4-content','nav-5-content']
     list.forEach((e,index)=>{
       let scrollTop = document.documentElement.scrollTop || window.pageYOffset || document.body.scrollTop;
+      if (!document.getElementById(e)) {
+        return
+      }
       const offsetTopStart = document.getElementById(e).offsetTop;
       const offsetHeight = document.getElementById(e).offsetHeight;
       const offsetTopEnd = offsetTopStart + offsetHeight;
@@ -363,8 +366,7 @@ export default function Home({ teamData, productData, articleListType1, articleL
                 <div className={styles.jingxuanContent}>
                   <div>玖兆精选</div>
                   {
-                    articleListType1.map((t) =>{if(t.TYPE_NAME==='玖兆精选') { return 
-                      <Link key={t.id} href={`/post/${t.id}`}>
+                    articleListType1.map((t) =><Link key={t.id} href={`/post/${t.id}`}>
                     <div  className={styles.postItem}>
                     <img src={t.IMG}/>
                     <div className={styles.postItemContent}>
@@ -372,14 +374,13 @@ export default function Home({ teamData, productData, articleListType1, articleL
                       <p className={styles.postItemCDesc}>{t.DESC}</p>
                       <p className={styles.postItemCTime}>{t.CREATE_TIME}</p>
                     </div>
-                  </div></Link>} else {return ''}})
+                  </div></Link>)
                   }
                 </div>
                 <div className={styles.dongtaiContent}>
                   <div>项目动态</div>
                   {
-                    articleListType2.map((t) =>{if(t.TYPE_NAME==='项目动态') { return 
-                      <Link key={t.id} href={`/post/${t.id}`}>
+                    articleListType2.map((t) =><Link key={t.id} href={`/post/${t.id}`}>
                     <div  className={styles.postItem}>
                     <img src={t.IMG}/>
                     <div className={styles.postItemContent}>
@@ -387,7 +388,7 @@ export default function Home({ teamData, productData, articleListType1, articleL
                       <p className={styles.postItemCDesc}>{t.DESC}</p>
                       <p className={styles.postItemCTime}>{t.CREATE_TIME}</p>
                     </div>
-                  </div></Link>} else {return ''}})
+                  </div></Link>)
                   }
                 </div>
               </div>

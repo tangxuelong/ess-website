@@ -4,7 +4,6 @@
 }
 .banner img{
   width: 100%;
-  height: 600px;
   display: block;
 }
 
@@ -185,4 +184,76 @@
 .productImg img {
   width: 100%;
   display: block;
+}
+
+@media (max-width: 767px) {
+  .content {
+    margin-top: 15px;
+    padding: 0 15px;
+  }
+  .title {
+    font-size: 24px;
+    line-height: 30px;
+  }
+  .contenTime {
+    font-size: 14px;
+  }
+  .contenTimeDiv {
+    margin-top: 15px;
+  }
+  .contenTimeTag {
+    font-size: 14px;
+    width: 38px;
+    height: 20px;
+    line-height: 20px;
+  }
+  .contentDescIcon {
+    width: 22px;
+    flex: 0 0 22px;
+  }
+  .contentDesc {
+    font-size: 11px;
+    line-height: 16px;
+  }
+  .contentDescDiv {
+    margin-top: 15px;
+  }
+  .contentTextDiv {
+    margin-top: 15px;
+  }
+  .contentFooter {
+    margin: 20px 20px 20px 20px;
+  }
+  .pagesDiv {
+    height: 80px;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    width: 100%;
+  }
+  .pagesContent {
+    width: 100%;
+    margin-top: 0;
+  }
+  .pageButton {
+    font-size: 14px;
+    line-height: 28px;
+    margin: 0;
+  }
+  .pageTitle {
+    display: none;
+  }
+  .likesArticle {
+    font-size: 18px
+  }
+  .productItem {
+    width: 40vw;
+  }
+  .likesArticleContent {
+    font-size: 12px;
+    line-height: 18px;
+    height: 45px;
+    padding: 5px;
+  }
 }
