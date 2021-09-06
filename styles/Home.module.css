@@ -190,12 +190,12 @@
 }
 
 .teamItem {
-  max-width: 370px;
+  max-width: 360px;
   display: flex;
   flex-direction: column;
   justify-content: flex-start;
   align-items: center;
-  min-height: 550px;
+  min-height: 510px;
   margin: 0 15px 0 15px;
   border: 2px solid #E8E9E9;
   border-radius: 10px;
@@ -400,7 +400,7 @@
   background: url('/background3.jpg') no-repeat;
   background-position: center;
   background-size: 100% 100%;
-  padding: 6vh 0;
+  padding: 0 0 6vh 0;
 }
 
 .lianxiwomenTel {

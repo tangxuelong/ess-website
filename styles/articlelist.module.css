@@ -1,0 +1,294 @@
+.banner {
+  width: 100%;
+  padding-top: 100px;
+}
+.banner img{
+  max-height: 600px;
+  width: 100%;
+  display: block;
+}
+
+.content {
+  max-width: 1200px;
+  margin: 47px auto 0 auto;
+}
+.title {
+  max-width: 692px;
+  font-size: 32px;
+  font-family: PingFang SC;
+  font-weight: 400;
+  color: #000000;
+  line-height: 48px;
+}
+.contenTimeDiv {
+  margin-top: 32px;
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+}
+.contenTimeTag {
+  font-size: 24px;
+  font-family: PingFang SC;
+  font-weight: 400;
+  color: #C49627;
+  display: inline-block;
+  width: 60px;
+  height: 30px;
+  background: #F9F2E4;
+  border-radius: 5px;
+  text-align: center;
+  line-height: 30px;
+}
+.contenTime {
+  font-size: 24px;
+  font-family: PingFang SC;
+  font-weight: 400;
+  color: #666666;
+  margin-left: 13px;
+}
+.contentDescDiv {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: flex-start;
+  margin-top: 51px;
+}
+.contentDescIcon {
+  display: flex;
+  flex: 0 0 45px;
+  width: 45px;
+  margin-right: 19px;
+}
+.contentDescIcon img {
+  width: 100%;
+  display: block;
+}
+.contentDesc {
+  display: flex;
+  flex: 1;
+  font-size: 22px;
+  font-family: PingFang SC;
+  font-weight: 400;
+  color: #666666;
+  line-height: 36px;
+  
+}
+.contentTextDiv {
+  margin-top: 50px;
+}
+.contentFooter {
+  margin: 100px 80px 0 80px;
+}
+.contentFooter img {
+  width: 100%;
+  display: block;
+}
+
+.pagesDiv {
+  height: 276px;
+  background: rgba(241, 232, 211, 0.34);
+}
+
+.pagesContent {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+.pagesContent>div{
+  width: 45%;
+}
+.pagesContent>div:hover {
+  cursor: pointer
+}
+.pagesPre {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+}
+
+.pageButtonNext {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-end;
+}
+
+.pageButton {
+  height: 28px;
+  font-size: 28px;
+  font-family: PingFang SC;
+  font-weight: bold;
+  color: #000000;
+  line-height: 44px;
+  margin-top: 49px;
+}
+
+.pageTitle {
+  height: 27px;
+  font-size: 28px;
+  font-family: PingFang SC;
+  font-weight: 400;
+  color: #000000;
+  line-height: 44px;
+  margin-top: 44px;
+}
+
+.likesArticle {
+  font-size: 28px;
+  font-family: PingFang SC;
+  font-weight: 400;
+  color: #000000;
+  line-height: 44px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+.likesArticleListDiv {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: flex-start;
+}
+.likesArticleList {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+  max-width: 1062px;;
+}
+.productDescText {
+  font-size: 14px;
+  color: rgb(0, 0, 0, 0.6);
+  line-height: 20px;
+}
+.productItem {
+  width: 334px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  margin: 10px;
+  cursor: pointer;
+}
+.likesArticleContent {
+  background: #efefef;
+  padding: 15px;
+  font-size: 18px;
+  line-height: 28px;
+  width: 100%;
+  height: 160px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+}
+.productDescTime {
+  color: rgb(0, 0, 0, 0.5);;
+  font-size: 14px;
+  display: flex;
+  align-self: flex-end;
+  margin-top: auto;
+}
+
+.likesArticleContent p{
+  text-overflow: -o-ellipsis-lastline;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+.productImg {
+  width: 100%;
+}
+.productImg img {
+  width: 100%;
+  display: block;
+}
+
+@media (max-width: 767px) {
+  .content {
+    margin-top: 15px;
+    padding: 0 15px;
+  }
+  .title {
+    font-size: 24px;
+    line-height: 30px;
+  }
+  .contenTime {
+    font-size: 14px;
+  }
+  .contenTimeDiv {
+    margin-top: 15px;
+  }
+  .contenTimeTag {
+    font-size: 14px;
+    width: 38px;
+    height: 20px;
+    line-height: 20px;
+  }
+  .contentDescIcon {
+    width: 22px;
+    flex: 0 0 22px;
+  }
+  .contentDesc {
+    font-size: 11px;
+    line-height: 16px;
+  }
+  .contentDescDiv {
+    margin-top: 15px;
+  }
+  .contentTextDiv {
+    margin-top: 15px;
+  }
+  .contentFooter {
+    margin: 20px 20px 20px 20px;
+  }
+  .pagesDiv {
+    height: 80px;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    width: 100%;
+  }
+  .pagesContent {
+    width: 100%;
+    margin-top: 0;
+  }
+  .pageButton {
+    font-size: 14px;
+    line-height: 28px;
+    margin: 0;
+  }
+  .pageTitle {
+    display: none;
+  }
+  .likesArticle {
+    font-size: 18px
+  }
+  .productItem {
+    width: 40vw;
+  }
+  .likesArticleContent {
+    font-size: 12px;
+    line-height: 18px;
+    height: 45px;
+    padding: 5px;
+  }
+  .likesArticleContent p:first-child {
+    display: block;
+  }
+  .likesArticleContent p{
+    display: none;
+  }
+  .banner {
+    padding-top: 54px;
+  }
+}

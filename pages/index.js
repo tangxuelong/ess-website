@@ -204,6 +204,9 @@ export default function Home({ teamData, productData, articleListType1, articleL
     var r = window.location.search.substr(1).match(reg);   // 用这则表达式筛选出含有目标参数(name)的 r。
     if (r != null) return unescape(r[2]); return null;              //返回参数值。
   }
+  function openUrl (url){
+    window.open(url)
+  }
   return (
     <div className={styles.container}>
       <Head>
@@ -248,10 +251,10 @@ export default function Home({ teamData, productData, articleListType1, articleL
         <div className={styles.viewConent}>
           <div id="nav-0-content" className={styles.banner}>
               <div className={styles.bannerContent}>
-                <p className={styles.companyName + ' wow fadeInRightBig'}  data-wow-duration="1s" data-wow-delay="0s">玖兆投资</p>
-                <p className={styles.companyDesc1 + ' wow fadeInRightBig'} data-wow-duration="1.5s" data-wow-delay="0s">经玖至兆 为您投资</p>
-                <p className={styles.companyDesc2 + ' wow fadeInRightBig'} data-wow-duration="1.5s" data-wow-delay="0s">玖兆康乾投资管理有限公司成立于2016年5月，在北京、南京、成都、西安、大连、深圳、上海等地设有分支机构</p>
-                <p className={styles.companyDesc2 + ' wow fadeInRightBig'} data-wow-duration="1.5s" data-wow-delay="0s">目前旗下管理多支基金，管理资金规模超过80亿元人民币。</p>
+                <p className={styles.companyName + ' wow fadeInDown'}  data-wow-duration="1s" data-wow-delay="0s">玖兆投资</p>
+                <p className={styles.companyDesc1 + ' wow fadeInDown'} data-wow-duration="1.5s" data-wow-delay="0s">经玖至兆 为您投资</p>
+                <p className={styles.companyDesc2 + ' wow fadeInDown'} data-wow-duration="1.5s" data-wow-delay="0s">玖兆康乾投资管理有限公司成立于2016年5月，在北京、南京、成都、西安、大连、深圳、上海等地设有分支机构</p>
+                <p className={styles.companyDesc2 + ' wow fadeInDown'} data-wow-duration="1.5s" data-wow-delay="0s">目前旗下管理多支基金，管理资金规模超过80亿元人民币。</p>
               </div>
           </div>
           <div id="nav-1-content" className={styles.touzicelue}>
@@ -337,32 +340,40 @@ export default function Home({ teamData, productData, articleListType1, articleL
           <div id="nav-4-content" className={styles.news}>
             <div  className={styles.newsContent + ' ' +styles.newsContent1200}>
               <div className={styles.newsTypeTitle+ ' wow bounceInUp'} data-wow-duration="1.5s" data-wow-delay="0s">
-                <div>项目动态</div>
-                <div>玖兆精选</div>
+                <div style={{display: 'flex', flexDirection: 'row', justifyContent:'space-between', alignItems: 'center'}}><span>项目动态</span>
+                  <Link href={'/articles_product'}>
+                    <span style={{fontSize: '14px', color: 'rgba(208, 159, 38, 1)', cursor: 'pointer', marginRight: '15px'}}>更多{'>'}{'>'}</span>
+                  </Link>
+                </div>
+                <div style={{display: 'flex', flexDirection: 'row', justifyContent:'space-between', alignItems: 'center'}}><span>玖兆精选</span>
+                  <Link href={'/articles_news'}>
+                    <span style={{fontSize: '14px', color: 'rgba(208, 159, 38, 1)', marginRight: '15px'}}>更多{'>'}{'>'}</span>
+                  </Link>
+                </div>
               </div>
               <div className={styles.mixnewsContent + ' wow bounceInUp'} data-wow-duration="1.5s" data-wow-delay="0s">
                 <div className={styles.dongtaiContent}>
                   {
-                    articleListType2.map((t) =>{if(t.TYPE_NAME==='项目动态') { return <Link key={t.id} href={`/post/${t.id}`}><div className={styles.postItem}>
+                    articleListType2.map((t) =><div key={t.id} onClick={()=>openUrl(t.LINK)} className={styles.postItem}>
                     <img src={t.IMG}/>
                     <div className={styles.postItemContent}>
                       <p className={styles.postItemCTitle}>{t.TITLE}</p>
                       <p className={styles.postItemCDesc}>{t.DESC}</p>
                       <p className={styles.postItemCTime}>{t.CREATE_TIME}</p>
                     </div>
-                  </div></Link>} else {return ''}})
+                  </div>)
                   }
                 </div>
                 <div className={styles.jingxuanContent}>
                   {
-                    articleListType1.map((t) =>{if(t.TYPE_NAME==='玖兆精选') { return <Link key={t.id} href={`/post/${t.id}`}><div className={styles.postItem}>
+                    articleListType1.map((t) =><div key={t.id} onClick={()=>openUrl(t.LINK)} className={styles.postItem}>
                     <img src={t.IMG}/>
                     <div className={styles.postItemContent}>
                       <p className={styles.postItemCTitle}>{t.TITLE}</p>
                       <p className={styles.postItemCDesc}>{t.DESC}</p>
                       <p className={styles.postItemCTime}>{t.CREATE_TIME}</p>
                     </div>
-                  </div></Link>} else {return ''}})
+                  </div>)
                   }
                   
                 </div>
@@ -372,31 +383,39 @@ export default function Home({ teamData, productData, articleListType1, articleL
               <div className={styles.mixnewsContent}>
                 
                 <div className={styles.dongtaiContent}>
-                  <div>项目动态</div>
+                  <div style={{display: 'flex', flexDirection: 'row', justifyContent:'space-between', alignItems: 'center',  marginBottom: '5px'}}><span>项目动态</span>
+                    <Link href={'/articles_product'}>
+                      <span style={{fontSize: '14px', color: 'rgba(208, 159, 38, 1)', cursor: 'pointer'}}>更多{'>'}{'>'}</span>
+                    </Link>
+                  </div>
                   {
-                    articleListType2.map((t) =><Link key={t.id} href={`/post/${t.id}`}>
-                    <div  className={styles.postItem}>
+                    articleListType2.map((t) =>
+                    <div key={t.id} onClick={()=>openUrl(t.LINK)} className={styles.postItem}>
                     <img src={t.IMG}/>
                     <div className={styles.postItemContent}>
                       <p className={styles.postItemCTitle}>{t.TITLE}</p>
                       <p className={styles.postItemCDesc}>{t.DESC}</p>
                       <p className={styles.postItemCTime}>{t.CREATE_TIME}</p>
                     </div>
-                  </div></Link>)
+                  </div>)
                   }
                 </div>
                 <div className={styles.jingxuanContent}>
-                  <div>玖兆精选</div>
+                  <div style={{display: 'flex', flexDirection: 'row', justifyContent:'space-between', alignItems: 'center', marginBottom: '5px'}}><span>玖兆精选</span>
+                    <Link href={'/articles_news'}>
+                      <span style={{fontSize: '14px', color: 'rgba(208, 159, 38, 1)'}}>更多{'>'}{'>'}</span>
+                    </Link>
+                  </div>
                   {
-                    articleListType1.map((t) =><Link key={t.id} href={`/post/${t.id}`}>
-                    <div  className={styles.postItem}>
+                    articleListType1.map((t) =>
+                    <div key={t.id} onClick={()=>openUrl(t.LINK)} className={styles.postItem}>
                     <img src={t.IMG}/>
                     <div className={styles.postItemContent}>
                       <p className={styles.postItemCTitle}>{t.TITLE}</p>
                       <p className={styles.postItemCDesc}>{t.DESC}</p>
                       <p className={styles.postItemCTime}>{t.CREATE_TIME}</p>
                     </div>
-                  </div></Link>)
+                  </div>)
                   }
                 </div>
               </div>

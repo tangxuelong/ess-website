@@ -1,10 +1,10 @@
 import Head from 'next/head'
-import styles from '../../styles/Home.module.css'
-import styleId from '../../styles/Id.module.css'
+import styles from '../styles/Home.module.css'
+import styleId from '../styles/articlelist.module.css'
 import Script from 'next/script'
 import Link from 'next/link'
 
-function Blog({ posts , preArtile, nextArtile, postsList}) {
+function Blog({ postsList}) {
       function dateFormat(fmt, date) {
         let ret;
         const opt = {
@@ -39,6 +39,9 @@ function Blog({ posts , preArtile, nextArtile, postsList}) {
           }
           
       }}
+      function openUrl (url){
+        window.open(url)
+      }
     return (
       <div className={styles.container} onLoad={initPage}>
         <Head>
@@ -80,66 +83,27 @@ function Blog({ posts , preArtile, nextArtile, postsList}) {
             </div>
           </div>
           <div className={styleId.banner}>
-            <img src="/banner1.jpg"></img>
-          </div>
-          <div className={styleId.content}>
-            <p className={styleId.title}>{posts.TITLE}</p>
-            <p className={styleId.contenTimeDiv}><span className={styleId.contenTimeTag}>原创</span> <span className={styleId.contenTime}>玖兆投资 { dateFormat("YYYY年mm月dd日", new Date(posts.CREATE_TIME))}</span></p>
-            <div className={styleId.contentDescDiv}>
-              <div className={styleId.contentDescIcon}>
-                <img src="/aticle-title.png"/>
-              </div>
-              <div className={styleId.contentDesc}>
-              {posts.DESC}
-              </div>
-            </div>
-            <div className={styleId.contentTextDiv} dangerouslySetInnerHTML={{__html: posts.CONTENT}}>
-            </div>
-            <div className={styleId.contentFooter}>
-              <img src="/aticle-footer.png"/>
-            </div>
-          </div>
-          <div className={styleId.pagesDiv}>
-            <div className={styleId.content +' '+ styleId.pagesContent}>
-              <Link href={`/post/${preArtile.id}`}>
-                <div className={styleId.pagesPre}>
-                  <div className={styleId.pageButton}>
-                    上一篇
-                  </div>
-                  <div className={styleId.pageTitle}>
-                    {preArtile.TITLE}
-                  </div>
-                </div>
-              </Link>
-              <Link href={`/post/${nextArtile.id}`}>
-                <div className={styleId.pageButtonNext}>
-                  <div className={styleId.pageButton}>
-                    下一篇
-                  </div>
-                  <div className={styleId.pageTitle}>
-                    {nextArtile.TITLE}
-                  </div>
-                </div>
-              </Link>
-            </div>
+            <img src="/WechatIMG50.jpeg"></img>
           </div>
           <div className={styleId.content}>
               <div className={styleId.likesArticle}>
-                猜你喜欢
+              项目动态
               </div>
-              <div className={styleId.likesArticleList}>
+              <div className={styleId.likesArticleListDiv}>
+                <div className={styleId.likesArticleList}>
                 {
                   postsList.map((t) =>
-                  <Link key={t.id} href={`/post/${t.id}`}>
-                    <div   className={styleId.productItem}>
+                    <div key={t.id} onClick={()=>{openUrl(t.LINK)}} className={styleId.productItem}>
                       <div className={styleId.productImg}><img src={t.IMG} /></div>
                       <div className={styleId.likesArticleContent}>
-                        <p className={styleId.productDesc + ' TextWidthScope8'}>{t.TITLE}</p>
+                        <p className={styleId.productDesc + ' TextWidthScope2'}>{t.TITLE}</p>
+                        <p className={styleId.productDescText + ' TextWidthScope3'}>{t.DESC}</p>
+                        <p className={styleId.productDescTime}>{dateFormat('YYYY年mm月dd日', new Date(t.CREATE_TIME))}</p>
                       </div>
                     </div>
-                  </Link>
                   )
                 }
+                </div>
               </div>
             </div>
         </main>
@@ -167,6 +131,7 @@ function Blog({ posts , preArtile, nextArtile, postsList}) {
               }
               
             }}
+            
           />
       </div>
     )
@@ -178,44 +143,16 @@ function Blog({ posts , preArtile, nextArtile, postsList}) {
   export async function getStaticProps(context) {
     const res = await fetch('http://127.0.0.1:7001/api/getArticleList')
     const data = await res.json()
-    let currentArtile = {}
-    let preArtile = {}
-    let nextArtile = {}
-    data.data.articleList.forEach((t,index)=>{
+    let postsList = []
+    data.data.articleList.forEach((t)=>{
       t.IMG = 'http://141.164.38.217' + t.IMG
-      if(parseInt(t.id) === parseInt(context.params.id)) {
-        currentArtile = t;
-        let preIndex = index-1;
-        let nextIndex = index+1;
-        if(index == 0) {
-          preIndex = data.data.articleList.length -1;
-          
-        }
-        if (index == data.data.articleList.length -1) {
-          nextIndex = 0;
-        }
-        preArtile = data.data.articleList[preIndex];
-        nextArtile = data.data.articleList[nextIndex];
+      if (t.TYPE_NAME === '项目动态') {
+        postsList.push(t)
       }
     })
-    const posts = currentArtile
-    function getRandomArrayElements(arr, count) {
-        var shuffled = arr.slice(0), i = arr.length, min = i - count, temp, index;
-        while (i-- > min) {
-            index = Math.floor((i + 1) * Math.random());
-            temp = shuffled[index];
-            shuffled[index] = shuffled[i];
-            shuffled[i] = temp;
-        }
-        return shuffled.slice(min);
-    }
-    const postsList = getRandomArrayElements(data.data.articleList, 6)
   
     return {
       props: {
-        posts,
-        preArtile,
-        nextArtile,
         postsList
       },
       // Next.js will attempt to re-generate the page:
@@ -223,24 +160,6 @@ function Blog({ posts , preArtile, nextArtile, postsList}) {
       // - At most once every 10 seconds
       revalidate: 10, // In seconds
     }
-  }
-  
-  // This function gets called at build time on server-side.
-  // It may be called again, on a serverless function, if
-  // the path has not been generated.
-  export async function getStaticPaths() {
-    const res = await fetch('http://127.0.0.1:7001/api/getArticleList')
-    const data = await res.json()
-    const posts = data.data.articleList
-    // Get the paths we want to pre-render based on posts
-    const paths = posts.map((post) => ({
-      params: { id: ''+post.id },
-    }))
-  
-    // We'll pre-render only these paths at build time.
-    // { fallback: blocking } will server-render pages
-    // on-demand if the path doesn't exist.
-    return { paths, fallback: 'blocking' }
   }
   
   export default Blog
