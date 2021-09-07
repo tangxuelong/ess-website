@@ -554,8 +554,9 @@
     margin-top: 10px;
   }
   .mixnewsContent div.postItem img {
-    flex: 0 0 140px;
-    width: 140px;
+    flex: 0 0 120px;
+    width: 120px;
+    height: 80px;
     display: flex;
   }
   .mixnewsContent div.postItem .postItemCTitle {
