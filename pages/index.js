@@ -306,12 +306,12 @@ export default function Home({ teamData, productData, articleListType1, articleL
             <div className={styles.teamList}>
               {
                 teamData.map((t) =><div key={t.name} className={styles.teamItem}>
-                  <Image
+                  <img
                     className={styles.teamHeadImg + ' wow flipInX'} data-wow-duration="1.5s" data-wow-delay="0s"
                     src={t.headImg}
                     alt="Picture of the touzicelue"
-                    width={119}
-                    height={119}
+                    width='119'
+                    height='119'
                   />
                   <p className={styles.teamName+ ' wow fadeInUp'} data-wow-duration="1.5s" data-wow-delay="0s">{t.name}</p>
                   <p className={styles.teamTag+ ' wow fadeInUp'} data-wow-duration="1.5s" data-wow-delay="0s">{t.tag}</p>
