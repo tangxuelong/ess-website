@@ -328,7 +328,7 @@ export default function Home({ teamData, productData, articleListType1, articleL
             <div className={styles.productList}>
               {
                 productData.map((t) =><div key={t.name}  className={styles.productItem+ ' wow rotateInUpLeft'} data-wow-duration="1.5s" data-wow-delay="0s">
-                  <div className={styles.productImg} style={{background: t.color}}><img src={t.headImg} /></div>
+                  <div className={styles.productImg} style={{background: t.color, height: '160px'}}><img src={t.headImg} /></div>
                   <div className={styles.productContent}>
                     <p className={styles.productName}>{t.name}</p>
                     <p className={styles.productDesc + ' TextWidthScope8'}>{t.desc}</p>
