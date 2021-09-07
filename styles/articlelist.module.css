@@ -204,11 +204,10 @@
   line-clamp: 2;
   -webkit-box-orient: vertical;
 }
-.productImg {
-  width: 100%;
-}
+
 .productImg img {
-  width: 100%;
+  width: 334px;
+  height: 222px;
   display: block;
 }
 
