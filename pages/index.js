@@ -301,7 +301,7 @@ export default function Home({ teamData, productData, articleListType1, articleL
           <div id="nav-2-content" className={styles.teamIntro}>
             <div className={styles.touzicelueTitle}>
               <div style={{zIndex:9, height: '20px',background: '#E1C280'}} className={styles.touzicelueTitleBg}></div>
-              <div style={{zIndex:10, height: '52px', color: '#FFF'}} className={styles.touzicelueTitleBg + ' wow fadeInUp'} data-wow-duration="1.5s" data-wow-delay="0s">管理团队</div>
+              <div style={{zIndex:10, height: '52px', color: '#FFF', opacity: '1'}} className={styles.touzicelueTitleBg + ' wow fadeInUp'} data-wow-duration="1.5s" data-wow-delay="0s">管理团队</div>
             </div>
             <div className={styles.teamList}>
               {
@@ -424,7 +424,7 @@ export default function Home({ teamData, productData, articleListType1, articleL
           <div id="nav-5-content" className={styles.lianxiwomen}>
             <div className={styles.touzicelueTitle}>
               <div style={{zIndex:9, height: '20px',background: '#E1C280'}} className={styles.touzicelueTitleBg}></div>
-              <div style={{zIndex:10, height: '52px', color: '#FFF'}} className={styles.touzicelueTitleBg + ' wow fadeInUp'} data-wow-duration="1.5s" data-wow-delay="0s">联系我们</div>
+              <div style={{zIndex:10, height: '52px', color: '#FFF', opacity: '1'}} className={styles.touzicelueTitleBg + ' wow fadeInUp'} data-wow-duration="1.5s" data-wow-delay="0s">联系我们</div>
             </div>
             <p className={styles.lianxiwomenTel + ' wow fadeInUp'} data-wow-duration="1.5s" data-wow-delay="0s">联系电话：010-53398289 <span>邮箱：jiuzhaotouzi@jzcap.com</span></p>
             <div className={styles.lianxiwomendiv + ' wow fadeInUp'} data-wow-duration="1.5s" data-wow-delay="0s"></div>
@@ -515,7 +515,7 @@ export default function Home({ teamData, productData, articleListType1, articleL
                   boxClass: 'wow',
                   animateClass: 'animated',
                   offset: 0,
-                  mobile: false,
+                  mobile: true,
                   live: true
               });
               wow.init();
