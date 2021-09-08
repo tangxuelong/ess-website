@@ -342,12 +342,16 @@ export default function Home({ teamData, productData, articleListType1, articleL
               <div className={styles.newsTypeTitle+ ' wow bounceInUp'} data-wow-duration="1.5s" data-wow-delay="0s">
                 <div style={{display: 'flex', flexDirection: 'row', justifyContent:'space-between', alignItems: 'center'}}><span>项目动态</span>
                   <Link href={'/articles_product'}>
-                    <span style={{fontSize: '14px', color: 'rgba(208, 159, 38, 1)', cursor: 'pointer', marginRight: '15px'}}>更多{'>'}{'>'}</span>
+                    <span style={{fontSize: '14px', color: '#222328', cursor: 'pointer', marginRight: '15px', display: 'flex',flexDirection:'row', justifyContent: 'flex-end',alignItems:'center'}}>
+                      更多<img src="https://jdxl-img.jdxlt.com/uploads/665cd22e59eb4bc4b24fac476a043c84.png" style={{transform: 'rotate(180deg)', width: '16px'}} />
+                    </span>
                   </Link>
                 </div>
                 <div style={{display: 'flex', flexDirection: 'row', justifyContent:'space-between', alignItems: 'center'}}><span>玖兆精选</span>
                   <Link href={'/articles_news'}>
-                    <span style={{fontSize: '14px', color: 'rgba(208, 159, 38, 1)', marginRight: '15px'}}>更多{'>'}{'>'}</span>
+                    <span style={{fontSize: '14px', color: '#222328', cursor: 'pointer', marginRight: '15px', display: 'flex',flexDirection:'row', justifyContent: 'flex-end',alignItems:'center'}}>
+                      更多<img src="https://jdxl-img.jdxlt.com/uploads/665cd22e59eb4bc4b24fac476a043c84.png" style={{transform: 'rotate(180deg)', width: '16px'}} />
+                    </span>
                   </Link>
                 </div>
               </div>
@@ -385,7 +389,9 @@ export default function Home({ teamData, productData, articleListType1, articleL
                 <div className={styles.dongtaiContent}>
                   <div style={{display: 'flex', flexDirection: 'row', justifyContent:'space-between', alignItems: 'center',  marginBottom: '5px'}}><span>项目动态</span>
                     <Link href={'/articles_product'}>
-                      <span style={{fontSize: '14px', color: 'rgba(208, 159, 38, 1)', cursor: 'pointer'}}>更多{'>'}{'>'}</span>
+                      <span style={{fontSize: '14px', color: '#222328', cursor: 'pointer', marginRight: '15px', display: 'flex',flexDirection:'row', justifyContent: 'flex-end',alignItems:'center'}}>
+                        更多<img src="https://jdxl-img.jdxlt.com/uploads/665cd22e59eb4bc4b24fac476a043c84.png" style={{transform: 'rotate(180deg)', width: '16px'}} />
+                      </span>
                     </Link>
                   </div>
                   {
@@ -403,7 +409,9 @@ export default function Home({ teamData, productData, articleListType1, articleL
                 <div className={styles.jingxuanContent}>
                   <div style={{display: 'flex', flexDirection: 'row', justifyContent:'space-between', alignItems: 'center', marginBottom: '5px'}}><span>玖兆精选</span>
                     <Link href={'/articles_news'}>
-                      <span style={{fontSize: '14px', color: 'rgba(208, 159, 38, 1)'}}>更多{'>'}{'>'}</span>
+                      <span style={{fontSize: '14px', color: '#222328', cursor: 'pointer', marginRight: '15px', display: 'flex',flexDirection:'row', justifyContent: 'flex-end',alignItems:'center'}}>
+                        更多<img src="https://jdxl-img.jdxlt.com/uploads/665cd22e59eb4bc4b24fac476a043c84.png" style={{transform: 'rotate(180deg)', width: '16px'}} />
+                      </span>
                     </Link>
                   </div>
                   {
