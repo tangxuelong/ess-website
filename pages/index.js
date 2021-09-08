@@ -138,7 +138,7 @@ export async function getStaticProps() {
       };
       return fmt;
   }
-  const res = await fetch(`http://141.164.38.217:7001/api/getArticleList`)
+  const res = await fetch(`http://141.164.38.217:7001/api/getArticleListIndex`)
   const data = await res.json()
   let articleListType1 = [];
   let articleListType2 = [];
