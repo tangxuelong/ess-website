@@ -212,6 +212,14 @@
 }
 
 @media (max-width: 767px) {
+  .productImg {
+    width: 100%;
+  }
+  .productImg img {
+    width: 100% !important;
+    height: 100px;
+    display: block;
+  }
   .content {
     margin-top: 15px;
     padding: 0 15px;

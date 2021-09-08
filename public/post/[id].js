@@ -176,7 +176,7 @@ function Blog({ posts , preArtile, nextArtile, postsList}) {
   // It may be called again, on a serverless function, if
   // revalidation is enabled and a new request comes in
   export async function getStaticProps(context) {
-    const res = await fetch('http://127.0.0.1:7001/api/getArticleList')
+    const res = await fetch('http://141.164.38.217:7001/api/getArticleList')
     const data = await res.json()
     let currentArtile = {}
     let preArtile = {}
@@ -229,7 +229,7 @@ function Blog({ posts , preArtile, nextArtile, postsList}) {
   // It may be called again, on a serverless function, if
   // the path has not been generated.
   export async function getStaticPaths() {
-    const res = await fetch('http://127.0.0.1:7001/api/getArticleList')
+    const res = await fetch('http://141.164.38.217:7001/api/getArticleList')
     const data = await res.json()
     const posts = data.data.articleList
     // Get the paths we want to pre-render based on posts
