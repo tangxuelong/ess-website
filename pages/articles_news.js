@@ -83,7 +83,7 @@ function Blog({ postsList}) {
             </div>
           </div>
           <div className={styleId.banner}>
-            <img src="/WechatIMG50.jpeg"></img>
+            <img src="/banner2.jpg"></img>
           </div>
           <div className={styleId.content}>
               <div className={styleId.likesArticle}>

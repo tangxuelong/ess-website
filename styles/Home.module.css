@@ -6,7 +6,7 @@
 
   .nav {
     height: 100px;
-    background: #222328;
+    background: #2b3d4c;
     display: flex;
     flex-direction: row;
     justify-content: center;
@@ -344,7 +344,6 @@
   display: flex;
   flex-direction: row;
   justify-content: flex-start;
-  align-items: flex-start;
   cursor: pointer;
 }
 .mixnewsContent div.postItem:last-child {
@@ -362,7 +361,6 @@
   flex: 1;
   flex-direction: column;
   justify-content: flex-start;
-  align-items: flex-start
 }
 
 .mixnewsContent div.postItem .postItemContent .postItemCTitle {
@@ -394,6 +392,7 @@
   font-size: 14px;
   line-height: 20px;
   align-self: flex-end;
+  margin-top: auto;
 }
 
 .lianxiwomen {
@@ -572,8 +571,8 @@
     overflow: hidden;
     text-overflow: ellipsis;
     display: -webkit-box;
-    -webkit-line-clamp: 3;
-    line-clamp: 3;
+    -webkit-line-clamp: 2 !important;
+    line-clamp: 2 !important;
     -webkit-box-orient: vertical;
   } 
   .mixnewsContent div.postItem .postItemCTime {
