@@ -341,18 +341,15 @@ export default function Home({ teamData, productData, articleListType1, articleL
             <div  className={styles.newsContent + ' ' +styles.newsContent1200}>
               <div className={styles.newsTypeTitle+ ' wow bounceInUp'} data-wow-duration="1.5s" data-wow-delay="0s">
                 <div style={{display: 'flex', flexDirection: 'row', justifyContent:'space-between', alignItems: 'center'}}><span>项目动态</span>
-                  <Link href={'/articles_product'}>
-                    <span style={{fontSize: '14px', color: '#222328', cursor: 'pointer', marginRight: '15px', display: 'flex',flexDirection:'row', justifyContent: 'flex-end',alignItems:'center'}}>
-                      更多<img src="https://jdxl-img.jdxlt.com/uploads/665cd22e59eb4bc4b24fac476a043c84.png" style={{transform: 'rotate(180deg)', width: '16px'}} />
-                    </span>
-                  </Link>
+                  <span onClick={()=>openUrl('/articles_product')} style={{fontSize: '14px', color: '#222328', cursor: 'pointer', marginRight: '15px', display: 'flex',flexDirection:'row', justifyContent: 'flex-end',alignItems:'center'}}>
+                        更多<img src="https://jdxl-img.jdxlt.com/uploads/665cd22e59eb4bc4b24fac476a043c84.png" style={{transform: 'rotate(180deg)', width: '16px'}} />
+                      </span>
                 </div>
                 <div style={{display: 'flex', flexDirection: 'row', justifyContent:'space-between', alignItems: 'center'}}><span>玖兆精选</span>
-                  <Link href={'/articles_news'}>
-                    <span style={{fontSize: '14px', color: '#222328', cursor: 'pointer', marginRight: '15px', display: 'flex',flexDirection:'row', justifyContent: 'flex-end',alignItems:'center'}}>
-                      更多<img src="https://jdxl-img.jdxlt.com/uploads/665cd22e59eb4bc4b24fac476a043c84.png" style={{transform: 'rotate(180deg)', width: '16px'}} />
-                    </span>
-                  </Link>
+                
+                  <span onClick={()=>openUrl('/articles_news')} style={{fontSize: '14px', color: '#222328', cursor: 'pointer', marginRight: '15px', display: 'flex',flexDirection:'row', justifyContent: 'flex-end',alignItems:'center'}}>
+                        更多<img src="https://jdxl-img.jdxlt.com/uploads/665cd22e59eb4bc4b24fac476a043c84.png" style={{transform: 'rotate(180deg)', width: '16px'}} />
+                      </span>
                 </div>
               </div>
               <div className={styles.mixnewsContent + ' wow bounceInUp'} data-wow-duration="1.5s" data-wow-delay="0s">
@@ -388,11 +385,9 @@ export default function Home({ teamData, productData, articleListType1, articleL
                 
                 <div className={styles.dongtaiContent}>
                   <div style={{display: 'flex', flexDirection: 'row', justifyContent:'space-between', alignItems: 'center',  marginBottom: '5px'}}><span>项目动态</span>
-                    <Link href={'/articles_product'}>
-                      <span style={{fontSize: '14px', color: '#222328', cursor: 'pointer', marginRight: '15px', display: 'flex',flexDirection:'row', justifyContent: 'flex-end',alignItems:'center'}}>
+                      <span onClick={()=>openUrl('/articles_product')} style={{fontSize: '14px', color: '#222328', cursor: 'pointer', marginRight: '15px', display: 'flex',flexDirection:'row', justifyContent: 'flex-end',alignItems:'center'}}>
                         更多<img src="https://jdxl-img.jdxlt.com/uploads/665cd22e59eb4bc4b24fac476a043c84.png" style={{transform: 'rotate(180deg)', width: '16px'}} />
                       </span>
-                    </Link>
                   </div>
                   {
                     articleListType2.map((t) =>
@@ -408,11 +403,9 @@ export default function Home({ teamData, productData, articleListType1, articleL
                 </div>
                 <div className={styles.jingxuanContent}>
                   <div style={{display: 'flex', flexDirection: 'row', justifyContent:'space-between', alignItems: 'center', marginBottom: '5px'}}><span>玖兆精选</span>
-                    <Link href={'/articles_news'}>
-                      <span style={{fontSize: '14px', color: '#222328', cursor: 'pointer', marginRight: '15px', display: 'flex',flexDirection:'row', justifyContent: 'flex-end',alignItems:'center'}}>
+                    <span onClick={()=>openUrl('/articles_news')} style={{fontSize: '14px', color: '#222328', cursor: 'pointer', marginRight: '15px', display: 'flex',flexDirection:'row', justifyContent: 'flex-end',alignItems:'center'}}>
                         更多<img src="https://jdxl-img.jdxlt.com/uploads/665cd22e59eb4bc4b24fac476a043c84.png" style={{transform: 'rotate(180deg)', width: '16px'}} />
                       </span>
-                    </Link>
                   </div>
                   {
                     articleListType1.map((t) =>
