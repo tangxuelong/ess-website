@@ -143,6 +143,7 @@ export async function getStaticProps() {
   let articleListType1 = [];
   let articleListType2 = [];
   data.data.articleList.map(t=>{
+    t.IMG = 'http://ess-website-img.oss-cn-beijing.aliyuncs.com' + t.IMG
     t.CREATE_TIME = dateFormat("YYYY.mm.dd", new Date(t.CREATE_TIME))
     if (t.TYPE_NAME == '玖兆精选' && articleListType1.length < 2) {
       articleListType1.push(t)
