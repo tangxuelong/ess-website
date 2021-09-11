@@ -152,7 +152,6 @@ export async function getStaticProps() {
       articleListType2.push(t)
     }
   })
-  const articleList = data.data.articleList
   return {
     props: { teamData, productData, articleListType1, articleListType2},
   }
