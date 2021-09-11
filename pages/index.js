@@ -209,9 +209,9 @@ export default function Home({ teamData, productData, articleListType1, articleL
   return (
     <div className={styles.container}>
       <Head>
-        <title>玖兆投资</title>
-        <meta name="description" content="玖兆康乾投资管理有限公司成立于2016年5月，在北京、南京、成都、西安、大连、深圳、上海等地设有分支机构，目前旗下管理多支基金，管理资金规模超过80亿元人民币。" /> 
-        <meta name="keywords" content="玖兆投资" />
+        <title>玖兆投资-经玖至兆 为您投资</title>
+        <meta name="description" content="玖兆投资主要围绕硬科技、大健康领域开展投资，投资风格是“精品+赋能+重仓”，核心优势是“专业精深+价值投资+全面赋能”。前期筛选优质的投资项目，后续为被投资企业提供专业、全面、管家式的投行服务，进行深度赋能。" /> 
+        <meta name="keywords" content="玖兆投资,玖兆投资官网,沈洪利,投资机构,VC,PE,天使投资,红杉,深创投,中信建投,君联资本,IDG,经纬,天智航,南京天溯,百望云,惠强新能源,银河水滴,乐聚机器人,京冶轴承,元年科技,百赛飞,伟禾生物,百迈生物医药,大帐房" />
         <link rel="icon" href="/favicon.ico" />
         <link rel="stylesheet" href="/animate.min.css" />
       </Head>
