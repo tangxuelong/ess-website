@@ -138,12 +138,11 @@ export async function getStaticProps() {
       };
       return fmt;
   }
-  const res = await fetch(`http://141.164.38.217:7001/api/getArticleListIndex`)
+  const res = await fetch(`http://127.0.0.1:7001/api/getArticleListIndex`)
   const data = await res.json()
   let articleListType1 = [];
   let articleListType2 = [];
   data.data.articleList.map(t=>{
-    t.IMG = 'http://141.164.38.217' + t.IMG
     t.CREATE_TIME = dateFormat("YYYY.mm.dd", new Date(t.CREATE_TIME))
     if (t.TYPE_NAME == '玖兆精选' && articleListType1.length < 2) {
       articleListType1.push(t)

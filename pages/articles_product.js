@@ -141,11 +141,10 @@ function Blog({ postsList}) {
   // It may be called again, on a serverless function, if
   // revalidation is enabled and a new request comes in
   export async function getStaticProps(context) {
-    const res = await fetch('http://141.164.38.217:7001/api/getArticleList')
+    const res = await fetch('http://127.0.0.1:7001/api/getArticleList')
     const data = await res.json()
     let postsList = []
     data.data.articleList.forEach((t)=>{
-      t.IMG = 'http://141.164.38.217' + t.IMG
       if (t.TYPE_NAME === '项目动态') {
         postsList.push(t)
       }
