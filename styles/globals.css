@@ -78,5 +78,6 @@ a {
     font-family: PingFang SC;
     font-weight: 400;
     color: rgba(255, 255, 255, 0.4);
+    flex-direction: column;
   }
 }
