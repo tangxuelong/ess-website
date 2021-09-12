@@ -57,8 +57,26 @@ a {
   font-weight: 400;
   color: rgba(255, 255, 255, 0.4);
 }
+.footerCopyRight a {
+  text-decoration: none;
+  display: inline-block;
+  margin-left: 10px;
+  font-size: 14px;
+  font-family: PingFang SC;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.4);
+}
 @media (max-width: 768px) {
   .footerCopyRight {
     height: 50px !important;
+  }
+  .footerCopyRight a {
+    text-decoration: none;
+    display: block;
+    margin-left: 0px;
+    font-size: 14px;
+    font-family: PingFang SC;
+    font-weight: 400;
+    color: rgba(255, 255, 255, 0.4);
   }
 }

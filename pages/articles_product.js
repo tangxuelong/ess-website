@@ -108,7 +108,7 @@ function Blog({ postsList}) {
             </div>
         </main>
         <div className='footerCopyRight'>
-          Copyright (©) 2020 由 玖兆投资 提供技术支持! 辽ICP备2021008324号-1
+          Copyright (©) 2020 由 玖兆投资 提供技术支持! <a href="https://beian.miit.gov.cn/#/Integrated/recordQuery">辽ICP备2021008324号-1</a>
         </div>
         <Script
             id="stripe-js"
