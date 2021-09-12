@@ -283,7 +283,7 @@ export default function Home({ teamData, productData, articleListType1, articleL
             </div>
             <div className={styles.touzicelueContent + ' wow zoomInRight'} data-wow-duration="2s" data-wow-delay="0s">
               <p>在投资策略上，公司主要围绕硬科技、大健康领域开展投资，投资风格是“精品+赋能+重仓”，核心优势是“专业精深+价值投资+全面赋能”。前期筛选优质的投资项目，后续为被投资企业提供专业、全面、管家式的投行服务，进行深度赋能。  </p>
-              <p style={{marginTop: '40px'}}>公司主要围绕《中国制造2025》、《国民经济和社会发展第十四个五年规划和2035年远景目标纲要》确定的方向以及我国在关键领域存在的短板和不足，重点投资于高端装备制造、人工智能与大数据、生物医药大健康、新能源新材料、新一代信息技术、军民融合等领域能够实现进口替代、自主可控、国际引领的项目。”</p>
+              <p style={{marginTop: '40px'}}>公司主要围绕《中国制造2025》、《国民经济和社会发展第十四个五年规划和2035年远景目标纲要》确定的方向以及我国在关键领域存在的短板和不足，重点投资于高端装备制造、人工智能与大数据、生物医药大健康、新能源新材料、新一代信息技术、军民融合等领域能够实现进口替代、自主可控、国际引领的项目。</p>
             </div>
             <div className={styles.touzicelueStarList  + ' wow rollIn'} data-wow-duration="2s" data-wow-delay="0s">
               {
