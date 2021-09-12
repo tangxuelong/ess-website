@@ -69,6 +69,7 @@ a {
 @media (max-width: 768px) {
   .footerCopyRight {
     height: 50px !important;
+    flex-direction: column !important;
   }
   .footerCopyRight a {
     text-decoration: none;
@@ -78,6 +79,5 @@ a {
     font-family: PingFang SC;
     font-weight: 400;
     color: rgba(255, 255, 255, 0.4);
-    flex-direction: column;
   }
 }
