@@ -56,7 +56,7 @@ function Blog({ postsList}) {
           <div className={styles.nav}>
             <div className={styles.navContainer}>
               <div id="nav-0" className={styles.navLogo}>
-                <img src="http://ess-website-img.oss-cn-beijing.aliyuncs.com/logo.png" />
+                <img src="https://ess-website-img.oss-accelerate.aliyuncs.com/logo.png" />
               </div>
               <div id="navMenus" className={styles.navMenus}>
                 <span></span>
@@ -83,7 +83,7 @@ function Blog({ postsList}) {
             </div>
           </div>
           <div className={styleId.banner}>
-            <img src="http://ess-website-img.oss-cn-beijing.aliyuncs.com/banner3.jpg"></img>
+            <img src="https://ess-website-img.oss-accelerate.aliyuncs.com/banner3.jpg"></img>
           </div>
           <div className={styleId.content}>
               <div className={styleId.likesArticle}>
@@ -145,7 +145,7 @@ function Blog({ postsList}) {
     const data = await res.json()
     let postsList = []
     data.data.articleList.forEach((t)=>{
-      t.IMG = 'http://ess-website-img.oss-cn-beijing.aliyuncs.com' + t.IMG.replace('/img/ueditor', '') + '?x-oss-process=image/resize,w_300'
+      t.IMG = 'https://ess-website-img.oss-accelerate.aliyuncs.com' + t.IMG.replace('/img/ueditor', '') + '?x-oss-process=image/resize,w_300'
       if (t.TYPE_NAME === '项目动态') {
         postsList.push(t)
       }

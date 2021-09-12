@@ -67,7 +67,7 @@
   min-height: 400px;
   position: relative;
   height: calc(100vh - 100px);
-  background: url('http://ess-website-img.oss-cn-beijing.aliyuncs.com/banner1.jpg') no-repeat;
+  background: url('https://ess-website-img.oss-accelerate.aliyuncs.com/banner1.jpg') no-repeat;
   background-position: center;
   background-size: 100% 100%;
 }
@@ -173,7 +173,7 @@
   flex-direction: column;
   justify-content: flex-start;
   align-items: center;
-  background: url('http://ess-website-img.oss-cn-beijing.aliyuncs.com/background2.jpg') no-repeat;
+  background: url('https://ess-website-img.oss-accelerate.aliyuncs.com/background2.jpg') no-repeat;
   background-position: center;
   background-size: 100% 100%;
 }
@@ -400,7 +400,7 @@
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  background: url('http://ess-website-img.oss-cn-beijing.aliyuncs.com/background3.jpg') no-repeat;
+  background: url('https://ess-website-img.oss-accelerate.aliyuncs.com/background3.jpg') no-repeat;
   background-position: center;
   background-size: 100% 100%;
   padding: 0 0 6vh 0;
