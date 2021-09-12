@@ -56,7 +56,7 @@ function Blog({ postsList}) {
           <div className={styles.nav}>
             <div className={styles.navContainer}>
               <div id="nav-0" className={styles.navLogo}>
-                <img src="/logo.png" />
+                <img src="http://ess-website-img.oss-cn-beijing.aliyuncs.com/logo.png" />
               </div>
               <div id="navMenus" className={styles.navMenus}>
                 <span></span>
@@ -83,7 +83,7 @@ function Blog({ postsList}) {
             </div>
           </div>
           <div className={styleId.banner}>
-            <img src="/banner3.jpg"></img>
+            <img src="http://ess-website-img.oss-cn-beijing.aliyuncs.com/banner3.jpg"></img>
           </div>
           <div className={styleId.content}>
               <div className={styleId.likesArticle}>

@@ -221,7 +221,7 @@ export default function Home({ teamData, productData, articleListType1, articleL
         <div className={styles.nav}>
           <div className={styles.navContainer}>
             <div id="nav-0" className={styles.navLogo}>
-              <img src="/logo.png" />
+              <img src="http://ess-website-img.oss-cn-beijing.aliyuncs.com/logo.png" />
             </div>
             <div id="navMenus" className={styles.navMenus}>
               <span></span>
@@ -307,7 +307,7 @@ export default function Home({ teamData, productData, articleListType1, articleL
                 teamData.map((t) =><div key={t.name} className={styles.teamItem}>
                   <img
                     className={styles.teamHeadImg + ' wow flipInX'} data-wow-duration="1.5s" data-wow-delay="0s"
-                    src={t.headImg}
+                    src={'http://ess-website-img.oss-cn-beijing.aliyuncs.com' + t.headImg}
                     alt="Picture of the touzicelue"
                     width='119'
                     height='119'
@@ -327,7 +327,7 @@ export default function Home({ teamData, productData, articleListType1, articleL
             <div className={styles.productList}>
               {
                 productData.map((t) =><div key={t.name}  className={styles.productItem+ ' wow rotateInUpLeft'} data-wow-duration="1.5s" data-wow-delay="0s">
-                  <div className={styles.productImg} style={{background: t.color}}><img src={t.headImg} /></div>
+                  <div className={styles.productImg} style={{background: t.color}}><img src={'http://ess-website-img.oss-cn-beijing.aliyuncs.com' + t.headImg} /></div>
                   <div className={styles.productContent}>
                     <p className={styles.productName}>{t.name}</p>
                     <p className={styles.productDesc + ' TextWidthScope8'}>{t.desc}</p>
@@ -444,7 +444,7 @@ export default function Home({ teamData, productData, articleListType1, articleL
                 <div className={styles.lianxiwomenOther + ' wow fadeInUp'} data-wow-duration="1.5s" data-wow-delay="0s" style={{margin: '0 58px'}}>
                   <div style={{fontSize: '18px', marginBottom: '40px'}}>官方公众号</div>
                   <div className="wechat">
-                    <img src='/wechat.png' />
+                    <img src='http://ess-website-img.oss-cn-beijing.aliyuncs.com/wechat.png' />
                   </div>
                 </div>
               </div>
