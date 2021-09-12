@@ -49,7 +49,7 @@ export async function getStaticProps() {
       headImg: '/product-tzh.png',
       color: 'rgba(10, 37, 106, 1)',
       name: '天智航',
-      desc: '国内第一台拥有完全自主知识产权的骨科机器人产品，为中国医疗机器人开拓者，获得100余项专利、20余项国家级和省部级科研重点项目、是医疗机器人国家地方联合工程研究中心依托单位。现已由中信建投证券保荐并成功登陆科创板，股票代码688277.SH'
+      desc: '国内第一台拥有完全自主知识产权的骨科机器人产品，为中国医疗机器人开拓者，获得100余项专利、20余项国家级和省部级科研重点项目、是医疗机器人国家地方联合工程研究中心依托单位。现已由中信建投证券保荐并成功登陆科创板，股票代码688277.SH。'
     },
     {
       headImg: '/product-njts.png',
@@ -252,7 +252,7 @@ export default function Home({ teamData, productData, articleListType1, articleL
               <div className={styles.bannerContent}>
                 <p className={styles.companyName + ' wow fadeInDown'}  data-wow-duration="1s" data-wow-delay="0s">玖兆投资</p>
                 <p className={styles.companyDesc1 + ' wow fadeInDown'} data-wow-duration="1.5s" data-wow-delay="0s">经玖至兆 为您投资</p>
-                <p className={styles.companyDesc2 + ' wow fadeInDown'} data-wow-duration="1.5s" data-wow-delay="0s">玖兆康乾投资管理有限公司成立于2016年5月，在北京、南京、成都、西安、大连、深圳、上海等地设有分支机构</p>
+                <p className={styles.companyDesc2 + ' wow fadeInDown'} data-wow-duration="1.5s" data-wow-delay="0s">玖兆康乾投资管理有限公司成立于2016年5月，在北京、南京、成都、西安、大连、深圳、上海等地设有分支机构。</p>
                 <p className={styles.companyDesc2 + ' wow fadeInDown'} data-wow-duration="1.5s" data-wow-delay="0s">目前旗下管理多支基金，管理资金规模超过80亿元人民币。</p>
               </div>
           </div>
@@ -511,14 +511,16 @@ export default function Home({ teamData, productData, articleListType1, articleL
             id="wow-js"
             src="/wow.min.js"
             onLoad={() => {
-              var wow = new WOW({
-                  boxClass: 'wow',
-                  animateClass: 'animated',
-                  offset: 0,
-                  mobile: true,
-                  live: true
-              });
-              wow.init();
+              if(window.screen.width>768) {
+                var wow = new WOW({
+                    boxClass: 'wow',
+                    animateClass: 'animated',
+                    offset: 0,
+                    mobile: true,
+                    live: true
+                });
+                wow.init();
+              }
             }} 
           />
         </div>
