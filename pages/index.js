@@ -29,7 +29,7 @@ export async function getStaticProps() {
       headImg: '/wzw.png',
       name: '汪志伟',
       tag: '合伙人',
-      desc: '曾任中国平安资深业务主管，国际龙奖获得者，多次荣获分区销冠。在多个领域拥有十余年的创业成功经历，并获得过中国品牌高峰论坛品牌跨界创新奖。拥有丰富的产业投资经验和丰富的产业资源人脉。'
+      desc: '曾任中国平安资深业务主管，国际龙奖获得者，多次荣获分区销冠。在多个领域拥有十余年的创业成功经历，并获得过中国品牌高峰论坛品牌跨界创新奖，拥有丰富的产业投资经验和丰富的产业资源人脉。'
     },
     {
       headImg: '/lry.png',
@@ -38,10 +38,22 @@ export async function getStaticProps() {
       desc: '曾任职民生银行多年，参与多个上市公司融资，沉淀了丰富的机构客户资源。同时担任多项国家级创新创业大赛评委及大型企业专家顾问，拥有丰富的上市公司产业资源及投资经验，具备扎实的研究功底，擅长发掘产业细分龙头项目。'
     },
     {
+      headImg: '/kongfei.png',
+      name: '孔飞',
+      tag: '合伙人',
+      desc: '中南财经大学毕业，金融学、会计学双学位。曾先后在南方民和、大华天诚及毕马威华振会计师事务所任职，拥有9年的大型内资、外资事务所审计经验；并在国信证券及财通证券投资银行部担任董事总经理，拥有丰富的IPO及资产重组经验。'
+    },
+    {
       headImg: '/xwh.png',
       name: '肖文虎',
       tag: '合伙人',
       desc: '曾任职于招商证券和光大证券，十余年服务过近百家上市公司及大股东，在上市公司债权和股权投资及创新方案设计、资产重组、市值管理等方面拥有丰富的实操经验，完成业务规模超两百亿，对中国资本市场政策及动态具有敏锐的把握。'
+    },
+    {
+      headImg: '/tangwei.png',
+      name: '唐维',
+      tag: '合伙人',
+      desc: '澳门科技大学工商管理博士。曾任职国内知名会计师事务所、国泰君安投行、雅居乐资本，近10年投行投资经验，代表项目有欧派家居、威马汽车、安居客等；创业方面，参与创立的高品咨询服务了近百家拟上市及上市公司的资本运作咨询项目。'
     }
   ]
   const productData = [
@@ -85,13 +97,37 @@ export async function getStaticProps() {
       headImg: '/product-jzzc.png',
       color: 'rgba(0, 97, 68, 1)',
       name: '京冶轴承',
-      desc: '国内唯一能够提供3MW以上风力发电轴承的公司，是国内为数不多的整套风电轴承供应商之一，公司风电轴承产品客户主要为大型央企、国企、上市公司等风电主机厂。三峡集团、铁路总公司入股形成在海上风电轴承、高铁轴承的进口替代和独家合作，为成熟且具备IPO申报条件的企业。'
+      desc: '国内唯一能够提供5MW以上风力发电轴承的公司，是国内为数不多的整套风电轴承供应商之一，公司风电轴承产品客户主要为大型央企、国企、上市公司等风电主机厂。三峡集团、铁路总公司入股形成在海上风电轴承、高铁轴承的进口替代和独家合作，为成熟且具备IPO申报条件的企业。'
     },
     {
       headImg: '/product-ynkj.png',
       color: 'rgba(146, 203, 227, 1)',
       name: '元年科技',
       desc: '国内成立时间最早的管理会计信息化服务公司，第一大股东为高瓴资本管理的基金。公司董事长是财政部首届管理会计咨询专家、中国会计学会信息化专业委员会副主任，为成熟且具备IPO申报条件的企业。'
+    },
+    {
+      headImg: '/product-jiutian.png',
+      color: 'rgba(171, 181, 186, 1)',
+      name: '芯视达',
+      desc: '芯视达是一家IC设计公司，专注于图像显示芯片的设计开发，致力于为全球显示驱动IC行业提供一站式整体解决方案。公司核心团队主要来自OV，团队深耕芯片行业超过20年，拥有丰富的产业经验。芯视达是少数具备Pixel设计能力的公司，其产品已经实现进口替代，为成熟且具备IPO申报条件的企业。'
+    },
+    {
+      headImg: '/product-shengdian.png',
+      color: 'rgba(10, 37, 106, 1)',
+      name: '圣点科技',
+      desc: '圣点科技是国内唯一一家独立实现静脉算法FPGA芯片设计的公司，是新一代生物识别-静脉识别领域的细分龙头企业。它拥有国内最大的静脉识别生物库，具有军工资质，可为金融、军工、安防、电力、社保、教育、政府等各行业提供最优的静脉生物识别产品与解决方案，为成熟且具备IPO申报条件的企业。'
+    },
+    {
+      headImg: '/product-jiutian.png',
+      color: 'rgba(146, 203, 227, 1)',
+      name: '九天微星',
+      desc: '九天微星，民营商业航天先行者、创新者、领军者，国内首家商业航天企业。九天微星深度参与国家“卫星互联网”新基建，是国内领先的小卫星全产业链服务商。我国首颗民营自研百公斤级卫星，首次民营在轨交付，唯一在轨商业化运营超过三年。九天微星为成熟且具备IPO申报条件的企业。'
+    },
+    {
+      headImg: '/product-kezhi.png',
+      color: 'rgba(10, 37, 106, 1)',
+      name: '可之科技',
+      desc: '可之科技掌握业内领先的深度强化学习、可解释机器学习技术，对数据依赖性低，可快速应用于多个行业及场景。团队由全球顶尖人工智能科学家及资深行业高管领军，具有扎实的底层技术研发能力、产品运营能力和行业经验。其成功服务高考、中考、大学英语四六级考试等国家级重大考试，占领教育信息化领域制高点。+城市，已与全国100+政府园区展开合作。'
     },
     {
       headImg: '/product-bsf.png',
@@ -252,7 +288,7 @@ export default function Home({ teamData, productData, articleListType1, articleL
               <div className={styles.bannerContent}>
                 <p className={styles.companyName + ' wow fadeInDown'}  data-wow-duration="1s" data-wow-delay="0s">玖兆投资</p>
                 <p className={styles.companyDesc1 + ' wow fadeInDown'} data-wow-duration="1.5s" data-wow-delay="0s">经玖至兆 为您投资</p>
-                <p className={styles.companyDesc2 + ' wow fadeInDown'} data-wow-duration="1.5s" data-wow-delay="0s">玖兆康乾投资管理有限公司成立于2016年5月，在北京、南京、成都、西安、大连、深圳、上海等地设有分支机构。</p>
+                <p className={styles.companyDesc2 + ' wow fadeInDown'} data-wow-duration="1.5s" data-wow-delay="0s">玖兆康乾投资管理有限公司成立于2016年5月，在北京、上海、深圳、广州、南京、成都、大连、西安等地设有分支机构。</p>
                 <p className={styles.companyDesc2 + ' wow fadeInDown'} data-wow-duration="1.5s" data-wow-delay="0s">目前旗下管理多支基金，管理资金规模超过100亿元人民币。</p>
               </div>
           </div>
@@ -433,12 +469,13 @@ export default function Home({ teamData, productData, articleListType1, articleL
                   <div style={{fontSize: '18px', marginBottom: '40px'}}>办公地址</div>
                   <div style={{fontSize: '15px', lineHeight: '15px'}}>
                      <p>北京：北京市东城区东长安街1号东方广场中办公楼C2座11层1108-09</p>
-                     <p>南京：江苏省南京市雨花台区软件大道170-1号天溯科技园3号楼</p>
-                     <p>成都：成都市成华区万科路9号万科魅力之城金库 三单元1415</p>
-                     <p>西安：陕西省西安市雁塔区锦业一路58号嘉昱大厦B座9层</p>
-                     <p>大连：辽宁省大连市中山区延安路9号一方大厦9层B</p>
-                     <p>深圳：深圳市福田保税区长富金茂大厦一号楼609室</p>
                      <p>上海：上海市虹口区东大名路501号白玉兰广场办公楼</p>
+                     <p>深圳：广东省深圳市福田保税区长富金茂大厦一号楼609室</p>
+                     <p>广州：广东省广州市天河区金融城绿地中心1306</p>
+                     <p>南京：江苏省南京市雨花台区软件大道170-1号天溯科技园3号楼</p>
+                     <p>成都：四川省成都市成华区万科路9号万科魅力之城金库 三单元1415</p>
+                     <p>大连：辽宁省大连市中山区延安路9号一方大厦9层B</p>
+                     <p>西安：陕西省西安市雁塔区锦业一路58号嘉昱大厦B座9层</p>
                   </div>
                 </div>
                 <div className={styles.lianxiwomenOther + ' wow fadeInUp'} data-wow-duration="1.5s" data-wow-delay="0s" style={{margin: '0 58px'}}>

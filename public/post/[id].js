@@ -43,7 +43,7 @@ function Blog({ posts , preArtile, nextArtile, postsList}) {
       <div className={styles.container} onLoad={initPage}>
         <Head>
           <title>玖兆投资</title>
-          <meta name="description" content="玖兆康乾投资管理有限公司成立于2016年5月，在北京、苏州、大连、西安、南京、成都、长沙等地设有分支机构，目前旗下管理多支基金，实际管理资金规模超过30亿元人民币。" /> 
+          <meta name="description" content="玖兆康乾投资管理有限公司成立于2016年5月，在北京、上海、深圳、广州、南京、成都、大连、西安等地设有分支机构，目前旗下管理多支基金，实际管理资金规模超过30亿元人民币。" /> 
           <meta name="keywords" content="玖兆投资" />
           <link rel="icon" href="/favicon.ico" />
         </Head>
