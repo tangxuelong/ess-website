@@ -288,7 +288,7 @@ export default function Home({ teamData, productData, articleListType1, articleL
               <div className={styles.bannerContent}>
                 <p className={styles.companyName + ' wow fadeInDown'}  data-wow-duration="1s" data-wow-delay="0s">玖兆投资</p>
                 <p className={styles.companyDesc1 + ' wow fadeInDown'} data-wow-duration="1.5s" data-wow-delay="0s">经玖至兆 为您投资</p>
-                <p className={styles.companyDesc2 + ' wow fadeInDown'} data-wow-duration="1.5s" data-wow-delay="0s">玖兆康乾投资管理有限公司成立于2016年5月，在北京、上海、深圳、广州、南京、成都、大连、西安等地设有分支机构。</p>
+                <p className={styles.companyDesc2 + ' wow fadeInDown'} data-wow-duration="1.5s" data-wow-delay="0s">玖兆康乾投资管理有限公司成立于2016年5月，在北京、上海、合肥、深圳、南京、成都、大连、西安等地设有分支机构。</p>
                 <p className={styles.companyDesc2 + ' wow fadeInDown'} data-wow-duration="1.5s" data-wow-delay="0s">目前旗下管理多支基金，管理资金规模超过100亿元人民币。</p>
               </div>
           </div>
@@ -470,8 +470,8 @@ export default function Home({ teamData, productData, articleListType1, articleL
                   <div style={{fontSize: '15px', lineHeight: '15px'}}>
                      <p>北京：北京市东城区东方广场E1座2001</p>
                      <p>上海：上海市虹口区东大名路501号白玉兰广场办公楼</p>
+                     <p>合肥：安徽省合肥市瑶海区幸福路与桃花潭路交口中国网谷物联网科技产业园1号楼20层</p>
                      <p>深圳：广东省深圳市福田保税区长富金茂大厦一号楼609室</p>
-                     <p>广州：广东省广州市天河区金融城绿地中心1306</p>
                      <p>南京：江苏省南京市雨花台区软件大道170-1号天溯科技园3号楼</p>
                      <p>成都：四川省成都市成华区万科路9号万科魅力之城金库三单元1415</p>
                      <p>大连：辽宁省大连市中山区人民路50号时代广场A座3103</p>
