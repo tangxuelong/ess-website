@@ -325,7 +325,7 @@ export default function Home({ teamData, productData, articleListType1, articleL
                 <p className={styles.companyName + ' wow fadeInDown'}  data-wow-duration="1s" data-wow-delay="0s">玖兆投资</p>
                 <p className={styles.companyDesc1 + ' wow fadeInDown'} data-wow-duration="1.5s" data-wow-delay="0s">经玖至兆 为您投资</p>
                 <p className={styles.companyDesc2 + ' wow fadeInDown'} data-wow-duration="1.5s" data-wow-delay="0s">玖兆康乾投资管理有限公司成立于2016年5月，在北京、上海、合肥、深圳、南京、成都、大连、西安等地设有分支机构。</p>
-                <p className={styles.companyDesc2 + ' wow fadeInDown'} data-wow-duration="1.5s" data-wow-delay="0s">目前旗下管理多支基金，管理资金规模超过100亿元人民币。</p>
+                {/* <p className={styles.companyDesc2 + ' wow fadeInDown'} data-wow-duration="1.5s" data-wow-delay="0s">目前旗下管理多支基金，管理资金规模超过100亿元人民币。</p> */}
               </div>
           </div>
           <div id="nav-1-content" className={styles.touzicelue}>
@@ -393,7 +393,7 @@ export default function Home({ teamData, productData, articleListType1, articleL
               }
             </div>
           </div>
-          <div id="nav-3-content" className={styles.touzixiangmu}>
+          {/* <div id="nav-3-content" className={styles.touzixiangmu}>
             <div className={styles.touzicelueTitle}>
               <div style={{zIndex:9, height: '20px',background: '#E1C280'}} className={styles.touzicelueTitleBg}></div>
               <div style={{zIndex:10, height: '52px'}} className={styles.touzicelueTitleBg + ' wow fadeInUp'} data-wow-duration="1.5s" data-wow-delay="0s">投资项目</div>
@@ -409,7 +409,7 @@ export default function Home({ teamData, productData, articleListType1, articleL
                 </div>)
               }
             </div>
-          </div>
+          </div> */}
           <div id="nav-4-content" className={styles.news}>
             <div  className={styles.newsContent + ' ' +styles.newsContent1200}>
               <div className={styles.newsTypeTitle+ ' wow bounceInUp'} data-wow-duration="1.5s" data-wow-delay="0s">
