@@ -108,7 +108,15 @@ function Blog({ postsList}) {
             </div>
         </main>
         <div className='footerCopyRight'>
-        Copyright©2021 玖兆投资 <a href="https://beian.miit.gov.cn/#/Integrated/recordQuery">辽ICP备2021008324号-1</a>
+        Copyright©2021 玖兆投资 <a href="https://beian.mps.gov.cn/#/query/webSearch" style="
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: rgb(116, 154, 227) !important;
+        "><img src="https://beian.mps.gov.cn/img/logo01.dd7ff50e.png" style="
+            width: 16px;
+            margin: 5px;
+        "></img>辽公网安备21020202000684号</a> <a href="https://beian.miit.gov.cn/#/Integrated/recordQuery">辽ICP备2021008324号-1</a>
         </div>
         <Script
             id="stripe-js"
