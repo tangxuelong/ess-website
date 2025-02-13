@@ -530,7 +530,7 @@ export default function Home({ teamData, productData, articleListType1, articleL
                 <div className={styles.lianxiwomenOther} style={{margin: '0 58px'}}>
                   <div style={{fontSize: '18px', marginBottom: '40px'}}>办公地址</div>
                   <div style={{fontSize: '15px', lineHeight: '15px'}}>
-                     <p>北京：北京市东城区东方广场E1座2001</p>
+                     <p>北京：北京市朝阳区西大望路甲22号合生汇写字楼S606</p>
                      <p>上海：上海市虹口区东大名路501号白玉兰广场办公楼</p>
                      <p>合肥：安徽省合肥市瑶海区幸福路与桃花潭路交口中国网谷物联网科技产业园1号楼20层</p>
                      <p>深圳：深圳市南山区粤海街道科技园社区科发路3号中电长城大厦B-1608</p>
