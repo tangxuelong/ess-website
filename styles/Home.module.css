@@ -126,6 +126,7 @@
   color: #000000;
   position: relative;
   margin-top: 59px;
+  white-space: nowrap;
 }
 .touzicelueTitleBg {
   position: absolute;
